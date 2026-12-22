@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <rect width="256" height="256" rx="58" fill="#b4460a"/>
+  <!-- Una goccia (drop) divisa nei tre lati visibili di un cubo. Centro 128,150, raggio 76. -->
+  <path d="M128 24C108 62 76 88 62.200 112L128 150 193.800 112C180 88 148 62 128 24Z" fill="#fff"/>
+  <path d="M62.200 112A76 76 0 0 0 128 226V150Z" fill="#ffc7a6"/>
+  <path d="M193.800 112A76 76 0 0 1 128 226V150Z" fill="#f58a4b"/>
+</svg>
