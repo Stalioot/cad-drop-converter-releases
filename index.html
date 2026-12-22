@@ -19,6 +19,7 @@ h1{font-size:40px;font-weight:500;line-height:1.15;margin:16px 0 12px}
 .scarica:hover{filter:brightness(1.08);box-shadow:0 5px 14px #0004}
 a:focus-visible,summary:focus-visible{outline:2px solid var(--p);outline-offset:3px;border-radius:4px}
 .testa .sotto{font-size:15px;margin:14px auto 0}
+nav.sotto{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 24px}section[id]{scroll-margin-top:16px}
 .finestra{display:block;width:100%;height:auto;border-radius:12px;box-shadow:0 8px 32px #0003;margin:0 0 32px}
 .griglia{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin:0 0 20px}
 section{background:var(--c);border:1px solid var(--l);border-radius:12px;padding:24px 28px;margin:0 0 20px}.griglia section{margin:0}
@@ -36,7 +37,8 @@ footer{text-align:center;color:var(--y);font-size:15px;padding:12px 0 0}
 <h1>CAD Drop Converter</h1>
 <p>Apri un disegno DWG, scegli i solidi 3D e salvali in STEP o 3DS. Non servono altri programmi.</p>
 <a class="scarica" href="https://github.com/Stalioot/cad-drop-converter-releases/releases/download/v0.1.0-alpha/CAD-Drop-Converter-0.1.0-alpha-installer.exe"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11m-5-5 5 5 5-5M5 20h14"/></svg>Scarica l'alpha</a>
-<p class="sotto">Versione 0.1.0 alpha · 78 MB · Windows 10 o 11 a 64 bit · Gratuita</p></header>
+<p class="sotto">Versione 0.1.0 alpha · 78 MB · Windows 10 o 11 a 64 bit · Gratuita</p>
+<nav class="sotto" aria-label="Guide"><a href="#installazione">Come si installa</a><a href="guida.html">Guida per i tester</a><a href="#disinstallare">Come si disinstalla</a></nav></header>
 
 <img class="finestra" src="finestra.png" width="1200" height="760" alt="La finestra dell'app: a sinistra due solidi in 3D, a destra l'elenco dei pezzi e le scelte per l'esportazione">
 
@@ -54,7 +56,7 @@ footer{text-align:center;color:var(--y);font-size:15px;padding:12px 0 0}
 </ul>
 <p class="nota">È una versione di prova. Per ora non usare i file creati per produrre pezzi veri.</p></section>
 
-<section><h2>Installazione</h2>
+<section id="installazione"><h2>Installazione</h2>
 <ol>
 <li>Scarica l'installer e aprilo.</li>
 <li>Se compare "PC protetto da Windows", clicca <b>Ulteriori informazioni</b> e poi <b>Esegui comunque</b>. L'avviso c'è perché l'installer non ha ancora una firma digitale.</li>
@@ -66,6 +68,22 @@ footer{text-align:center;color:var(--y);font-size:15px;padding:12px 0 0}
 <section><h2>Raccontaci com'è andata</h2>
 <p>La <a href="guida.html">guida per i tester</a> spiega come convertire un disegno, che cosa controllare e come salvare il log.</p>
 <p>Per un problema apri una <a href="https://github.com/Stalioot/cad-drop-converter-releases/issues">segnalazione su GitHub</a>. Le segnalazioni sono pubbliche: allega il log, ma non disegni riservati.</p></section>
+
+<section id="disinstallare"><h2>Disinstallare ed eliminare tutto</h2>
+<ol>
+<li>Se devi ancora mandarci un log, apri l'app e premi <b>Salva log</b>: la disinstallazione cancella quelli interni.</li>
+<li>Chiudi CAD Drop Converter.</li>
+<li>Apri le <b>Impostazioni</b> di Windows, poi <b>App</b> e <b>App installate</b>. In Windows 10 la voce si chiama <b>App e funzionalità</b>.</li>
+<li>Cerca <b>CAD Drop Converter</b>. In Windows 11 premi i tre puntini accanto al nome e scegli <b>Disinstalla</b>; in Windows 10 clicca sul nome e poi <b>Disinstalla</b>.</li>
+<li>Conferma. Non serve la password di amministratore.</li>
+</ol>
+<p>Windows toglie l'app, le icone, i log interni e la lingua scelta. Restano solo questi file, che puoi cancellare a mano:</p>
+<ul>
+<li>l'installer scaricato, di solito nella cartella <b>Download</b>: il nome inizia con <b>CAD-Drop-Converter</b>;</li>
+<li>i log che hai salvato tu: il nome inizia con <b>cad-drop-converter-log</b>;</li>
+<li>la cartella estratta dallo zip, se avevi provato una versione precedente.</li>
+</ul>
+<p class="nota">I file STEP e 3DS che hai esportato e i tuoi DWG restano dove sono. Cancellali solo se non ti servono più.</p></section>
 
 <footer><p>La versione definitiva avrà licenza AGPL-3.0. Le licenze delle librerie usate sono nella cartella <b>Licenze</b> dell'app installata.<br>AutoCAD e DWG sono marchi di Autodesk, che non ha legami con questa app.</p></footer>
 </main></body></html>
