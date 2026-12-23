@@ -29,7 +29,7 @@ summary{cursor:pointer;font-weight:500;padding:12px 0}details{border-top:1px sol
   <path d="M62.200 112A76 76 0 0 0 128 226V150Z" fill="#ffc7a6"/>
   <path d="M193.800 112A76 76 0 0 1 128 226V150Z" fill="#f58a4b"/>
 </svg><div><h1>Come provare CAD Drop Converter</h1>
-<p>L'app trasforma i solidi 3D di un disegno DWG in file STEP o 3DS, e le mesh in file 3DS. Ci serve sapere se i file che crea vanno bene nel tuo lavoro. Grazie per l'aiuto!</p></div></header>
+<p>L'app trasforma solidi 3D, superfici e regioni di un disegno DWG in file STEP o 3DS, e le mesh in file 3DS. Ci serve sapere se i file che crea vanno bene nel tuo lavoro. Grazie per l'aiuto!</p></div></header>
 
 <section>
 <h2>Installa l'app</h2>
@@ -102,10 +102,11 @@ Cosa cambierei nell'app:
 <details><summary>L'app si è chiusa da sola o si è bloccata</summary><p>Riaprila e premi subito <b>Salva log</b>: il file contiene anche quello che è successo prima della chiusura.</p></details>
 <details><summary>Il disegno non si apre</summary><p>L'app legge solo i DWG salvati nel formato AutoCAD 2018. In AutoCAD scegli <b>Salva con nome</b> e, in <b>Tipo file</b>, il formato <b>2018</b>. Poi riprova.</p></details>
 <details><summary>Un pezzo non si può convertire</summary><p>Alcune superfici non sono ancora gestite. Mandaci una foto dello schermo con il motivo indicato dall'app: ci dice cosa aggiungere.</p></details>
-<details><summary>L'app dice che non ci sono solidi 3D o mesh</summary><p>Il disegno contiene probabilmente superfici, regioni o oggetti con spessore, che l'app non converte. Trasformali in solidi nel CAD, salva il disegno e riaprilo. Se nel CAD sono già solidi, premi <b>Salva log</b> e mandaci il file: riporta quanti oggetti di ogni tipo ha trovato l'app.</p></details>
+<details><summary>L'app dice che non ci sono solidi 3D, superfici o mesh</summary><p>Il disegno contiene probabilmente linee o oggetti con spessore, che l'app non converte. Trasformali in solidi o superfici nel CAD, salva il disegno e riaprilo. Se nel CAD lo sono già, premi <b>Salva log</b> e mandaci il file: riporta quanti oggetti di ogni tipo ha trovato l'app.</p></details>
 <details><summary>L'app chiede di riaprire il disegno</summary><p>Il file è stato salvato di nuovo dopo che l'hai aperto. Riaprilo nell'app, così esporti la versione aggiornata.</p></details>
-<details><summary>Manca qualcosa nell'anteprima</summary><p>Mesh e facce 3D si vedono solo con il formato <b>3DS</b>: sceglilo in basso. Linee, superfici e regioni restano fuori. Premi <b>Avvisi del disegno</b> sotto l'elenco dei pezzi: il primo conta gli oggetti non convertiti.</p></details>
-<details><summary>Un pezzo è segnato «Aperto»</summary><p>È una mesh o un gruppo di facce 3D con dei bordi liberi, quindi non racchiude un volume. L'app la esporta com'è nel disegno, senza chiudere i buchi.</p></details>
+<details><summary>Manca qualcosa nell'anteprima</summary><p>Mesh e facce 3D si vedono solo con il formato <b>3DS</b>: sceglilo in basso. Linee, testi e oggetti con spessore restano fuori. Premi <b>Avvisi del disegno</b> sotto l'elenco dei pezzi: il primo conta gli oggetti non convertiti.</p></details>
+<details><summary>Un pezzo è segnato «Aperto»</summary><p>È una superficie, una regione oppure una mesh con dei bordi liberi, quindi non ha un volume. L'app la esporta com'è nel disegno, senza chiudere i buchi e senza darle spessore.</p></details>
+<details><summary>Un pezzo è segnato «Da controllare»</summary><p>È una mesh levigata con alcune facce orientate al contrario. L'app la esporta, ma la forma può essere diversa da quella che vedi in AutoCAD: confrontale prima di usare il file.</p></details>
 <details><summary>Le facce 3D sono riunite in un pezzo solo</summary><p>Succede quando si toccano e sono sullo stesso layer. Scegli il pezzo e premi <b>Facce incluse</b> per togliere la spunta a quelle che non vuoi.</p></details>
 <details><summary>Nel 3DS un pezzo è diviso in più oggetti</summary><p>Il formato 3DS limita la grandezza di ogni oggetto. L'app divide i pezzi molto dettagliati in parti con lo stesso nome e un numero, per esempio <b>2090-1</b> e <b>2090-2</b>. Le parti combaciano: tienile insieme.</p></details>
 <details><summary>L'app chiede una tolleranza più grande</summary><p>Succede con il 3DS, quando il pezzo ha troppi dettagli. Aumenta il numero in <b>Tolleranza</b>, per esempio da 0,1 a 0,4, ed esporta di nuovo.</p></details>

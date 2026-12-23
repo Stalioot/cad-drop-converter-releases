@@ -36,8 +36,8 @@ footer{text-align:center;color:var(--y);font-size:15px;padding:12px 0 0}
 <header class="testa"><img src="icona.svg" alt="" width="88" height="88">
 <h1>CAD Drop Converter</h1>
 <p>Apri un disegno DWG, scegli i pezzi 3D e salvali in STEP o 3DS. Non servono altri programmi.</p>
-<a class="scarica" href="https://github.com/Stalioot/cad-drop-converter-releases/releases/download/v0.2.2-alpha/CAD-Drop-Converter-0.2.2-alpha-installer.exe"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11m-5-5 5 5 5-5M5 20h14"/></svg>Scarica l'alpha</a>
-<p class="sotto">Versione 0.2.2 alpha · 78 MB · Windows 10 o 11 a 64 bit · Gratuita</p>
+<a class="scarica" href="https://github.com/Stalioot/cad-drop-converter-releases/releases/download/v0.2.3-alpha/CAD-Drop-Converter-0.2.3-alpha-installer.exe"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11m-5-5 5 5 5-5M5 20h14"/></svg>Scarica l'alpha</a>
+<p class="sotto">Versione 0.2.3 alpha · 78 MB · Windows 10 o 11 a 64 bit · Gratuita</p>
 <nav class="sotto" aria-label="Guide"><a href="#installazione">Come si installa</a><a href="#aggiornare">Come si aggiorna</a><a href="guida.html">Guida per i tester</a><a href="#disinstallare">Come si disinstalla</a></nav></header>
 
 <img class="finestra" src="finestra.png" width="1200" height="760" alt="La finestra dell'app: a sinistra l'elenco dei pezzi, a destra due solidi in 3D con i comandi sul pezzo scelto, in basso le scelte per l'esportazione">
@@ -51,7 +51,7 @@ footer{text-align:center;color:var(--y);font-size:15px;padding:12px 0 0}
 <section><h2>Prima di provarla</h2>
 <ul>
 <li>Legge solo i DWG salvati nel <b>formato AutoCAD 2018</b>. Per gli altri, in AutoCAD scegli Salva con nome e il formato 2018.</li>
-<li>Converte i <b>solidi 3D</b> in STEP e 3DS, <b>mesh e facce 3D</b> solo in 3DS. Linee, superfici e regioni restano fuori.</li>
+<li>Converte <b>solidi 3D, superfici e regioni</b> in STEP e 3DS, <b>mesh e facce 3D</b> solo in 3DS. Linee, testi e oggetti con spessore restano fuori.</li>
 <li>I disegni restano sul tuo PC: l'app non li invia a nessuno. All'avvio si collega a internet solo per vedere se c'è una versione nuova.</li>
 </ul>
 <p class="nota">È una versione di prova. Per ora non usare i file creati per produrre pezzi veri.</p></section>
@@ -63,7 +63,7 @@ footer{text-align:center;color:var(--y);font-size:15px;padding:12px 0 0}
 <li>Segui i passaggi. Non serve la password di amministratore.</li>
 </ol>
 <p>Non disattivare l'antivirus o le protezioni di Windows. Se il file viene bloccato, fermati e segnalacelo.</p>
-<details><summary>Controlla che il file sia quello originale</summary><p>In PowerShell, <code>Get-FileHash</code> sul file scaricato deve dare questo codice SHA-256:<br><code>d13bed485f8f028c8a107ca1e5c75b81040e41069fe7491fea81afdee21a0b69</code></p></details></section>
+<details><summary>Controlla che il file sia quello originale</summary><p>In PowerShell, <code>Get-FileHash</code> sul file scaricato deve dare questo codice SHA-256:<br><code>5ea4bb0728dfc66221e666601f005e84aa81b5a99dc3233b1a76df415747b9ce</code></p></details></section>
 
 <section id="aggiornare"><h2>Aggiornamenti</h2>
 <p>Dalla 0.2.1 l'app ti avvisa quando c'è una versione nuova. Premi <b>Aggiorna</b>: l'app la scarica, si chiude, la installa e si riapre. Log e impostazioni restano.</p>
