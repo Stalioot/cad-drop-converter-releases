@@ -153,12 +153,22 @@ footer{text-align:center;color:var(--y);font-size:15px;padding:12px 0 0}
 </main>
 <script>
 const radice=document.documentElement,tema=document.querySelector(".tema"),clip=[]
-const video=c=>`video/${c.nome}-${radice.dataset.tema}.mp4`
+const file=(c,tipo)=>`video/${c.nome}-${radice.dataset.tema}.${tipo}`
+// Su telefoni e tablet il risparmio energetico blocca i video: lì va un'immagine animata.
+const tocco=matchMedia("(hover:none)").matches
+function anima(c){
+  const src=file(c,"webp")
+  if(c.i?.getAttribute("src")==src)return
+  c.i?.remove()
+  const i=c.i=new Image;i.alt="";i.onload=()=>{if(c.i==i)c.schermo.append(i)};i.src=src
+}
 function parti(c){
-  if(!c.v){c.v=document.createElement("video");Object.assign(c.v,{muted:true,loop:true,playsInline:true});c.v.setAttribute("aria-hidden","true")
-    c.v.onplaying=()=>{if(!c.v.isConnected)c.schermo.append(c.v)}}
-  if(c.v.getAttribute("src")!=video(c))c.v.src=video(c)
-  c.v.play().catch(()=>{})
+  if(tocco||c.bloccato)return anima(c)
+  if(!c.v){c.v=document.createElement("video");c.v.muted=true;for(const a of["muted","loop","playsinline"])c.v.setAttribute(a,"");c.v.setAttribute("aria-hidden","true")}
+  if(c.v.getAttribute("src")!=file(c,"mp4"))c.v.src=file(c,"mp4")
+  // Safari avvia solo i video già nella pagina
+  if(!c.v.isConnected)c.schermo.append(c.v)
+  c.v.play().catch(e=>{if(e.name=="NotAllowedError"){c.bloccato=true;c.v.remove();anima(c)}})
 }
 const guarda=new IntersectionObserver(l=>l.forEach(e=>{const c=clip.find(c=>c.d==e.target);c.vista=e.isIntersecting
   c.vista?parti(c):c.v?.pause()}),{threshold:.35})
@@ -169,5 +179,5 @@ document.querySelectorAll(".clip").forEach(d=>{const c={d,nome:d.dataset.clip,sc
 const scrivi=()=>tema.textContent=radice.dataset.tema=="scuro"?"Tema chiaro":"Tema scuro"
 tema.hidden=false;scrivi()
 tema.onclick=()=>{radice.dataset.tema=radice.dataset.tema=="scuro"?"chiaro":"scuro";try{localStorage.tema=radice.dataset.tema}catch{}scrivi()
-  clip.forEach(c=>{if(c.vista)parti(c);else c.v?.remove()})}
+  clip.forEach(c=>{if(c.vista)parti(c);else{c.v?.remove();c.i?.remove();c.i=null}})}
 </script></body></html>
