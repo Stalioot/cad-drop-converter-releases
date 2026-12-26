@@ -58,17 +58,17 @@ footer{text-align:center;color:var(--y);font-size:15px;padding:12px 0 0}
 <header class="testa"><img src="icona.svg" alt="" width="88" height="88">
 <h1>CAD Drop Converter</h1>
 <p>Apri un DWG, scegli i pezzi e salvali in STEP o 3DS. Non servono altri programmi.</p>
-<a class="scarica" href="https://github.com/Stalioot/cad-drop-converter-releases/releases/download/v0.3.1-beta/CAD-Drop-Converter-0.3.1-beta-installer.exe"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11m-5-5 5 5 5-5M5 20h14"/></svg>Scarica la beta</a>
-<p class="sotto">Versione 0.3.1 beta · 78 MB · Windows 10 o 11 a 64 bit · Gratuita</p>
-<nav class="sotto" aria-label="Guide"><a href="#esempi">Esempi</a><a href="#installazione">Come si installa</a><a href="#aggiornare">Come si aggiorna</a><a href="guida.html">Guida per i tester</a><a href="#disinstallare">Come si disinstalla</a></nav></header>
+<a class="scarica" href="https://github.com/Stalioot/cad-drop-converter-releases/releases/download/v0.3.2-beta/CAD-Drop-Converter-0.3.2-beta-installer.exe"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11m-5-5 5 5 5-5M5 20h14"/></svg>Scarica la beta</a>
+<p class="sotto">Versione 0.3.2 beta · 78 MB · Windows 10 o 11 a 64 bit · Gratuita</p>
+<nav class="sotto" aria-label="Guide"><a href="#esempi">Esempi</a><a href="#installazione">Come si installa</a><a href="#aggiornare">Come si aggiorna</a><a href="novita.html">Novità</a><a href="guida.html">Guida per i tester</a><a href="#disinstallare">Come si disinstalla</a></nav></header>
 
 <div class="grande"><div class="clip" data-clip="uso"><div class="schermo" style="aspect-ratio:1560/1020"><img class="s" src="immagini/uso-scuro.webp" width="1560" height="1020" alt="La finestra dell'app con una staffa: a sinistra l'elenco dei pezzi, al centro il modello 3D, in basso formato ed esportazione"><img class="c" src="immagini/uso-chiaro.webp" width="1560" height="1020" alt="La finestra dell'app con una staffa: a sinistra l'elenco dei pezzi, al centro il modello 3D, in basso formato ed esportazione" loading=lazy></div><div class="comandi" hidden><button type="button" class="pieno">Schermo intero</button></div></div>
-<p class="didascalia">Trascini il DWG nella finestra, giri il modello e lo esporti in STEP. La ripresa è dell'app 0.3.1 a velocità normale; il puntatore è aggiunto e manca il passaggio in cui scegli dove salvare. I disegni più complessi richiedono più tempo.</p></div>
+<p class="didascalia">Trascini il DWG nella finestra, giri il modello e lo esporti in STEP. La ripresa è dell'app 0.3.2 a velocità normale; il puntatore è aggiunto e manca il passaggio in cui scegli dove salvare. I disegni più complessi richiedono più tempo.</p></div>
 
 <div class="fianco"><div class="testo"><h2 class="capo">Esporti solo i pezzi che ti servono</h2>
-<p>Clicca un pezzo e premi <b>Togli</b>: esce dalla vista e dal file. Il DWG non cambia.</p>
-<p><b>Mostra solo questo</b> nasconde gli altri, così lo guardi da vicino. Nel file restano tutti.</p></div>
-<div class="clip" data-clip="pezzi"><div class="schermo" style="aspect-ratio:1350/930"><img class="s" src="immagini/pezzi-scuro.webp" width="1350" height="930" alt="Un disegno con molti pezzi: quello scelto è evidenziato e sotto compaiono i comandi Togli e Mostra solo questo" loading=lazy><img class="c" src="immagini/pezzi-chiaro.webp" width="1350" height="930" alt="Un disegno con molti pezzi: quello scelto è evidenziato e sotto compaiono i comandi Togli e Mostra solo questo" loading=lazy></div><div class="comandi" hidden><button type="button" class="pieno">Schermo intero</button></div></div></div>
+<p>Clicca un pezzo e premi <b>Elimina</b>: esce dalla vista e dal file. Hai qualche secondo per premere <b>Annulla</b>. Il DWG non cambia.</p>
+<p><b>Isola</b> nasconde gli altri, così lo guardi da vicino. Nel file restano tutti. Con <b>Mostra tutto</b> tornano.</p></div>
+<div class="clip" data-clip="pezzi"><div class="schermo" style="aspect-ratio:1350/930"><img class="s" src="immagini/pezzi-scuro.webp" width="1350" height="930" alt="Un disegno con molti pezzi: quello scelto è evidenziato e sotto compaiono i comandi Elimina e Isola" loading=lazy><img class="c" src="immagini/pezzi-chiaro.webp" width="1350" height="930" alt="Un disegno con molti pezzi: quello scelto è evidenziato e sotto compaiono i comandi Elimina e Isola" loading=lazy></div><div class="comandi" hidden><button type="button" class="pieno">Schermo intero</button></div></div></div>
 
 <div class="griglia">
 <section><h2>STEP</h2><p>Superfici esatte, per CAD e lavorazioni. Se nel DWG raccordi, sweep o loft sono approssimati, l'app indica lo scarto.</p></section>
@@ -95,7 +95,7 @@ footer{text-align:center;color:var(--y);font-size:15px;padding:12px 0 0}
 <p style="margin-top:16px">Con uno scarto di 0,01 mm i triangoli diventano 6.120: la forma è più vicina all'originale e il file più pesante.</p></section>
 
 <section><h3>Solidi e mesh nello stesso disegno</h3>
-<p>Nel DWG ci sono 41 pezzi, di cui 16 sono mesh e facce 3D. Lo STEP non può contenerle: l'app te lo dice e con <b>Passa a 3DS</b> compaiono in azzurro.</p>
+<p>Nel DWG ci sono 41 pezzi, di cui 16 sono mesh e facce 3D. Lo STEP non può contenerle: l'app te lo dice e con <b>Usa 3DS</b> compaiono in azzurro.</p>
 <p>All'apertura quattro pezzi approssimati restano esclusi finché non metti tu la spunta. Degli altri, 21 vanno nello STEP e 37 nel 3DS.</p>
 <div class="clip" data-clip="mesh"><div class="schermo" style="aspect-ratio:1350/930"><img class="s" src="immagini/mesh-scuro.webp" width="1350" height="930" alt="Lo stesso disegno con il formato 3DS: le mesh sono azzurre, solidi e superfici grigi" loading=lazy><img class="c" src="immagini/mesh-chiaro.webp" width="1350" height="930" alt="Lo stesso disegno con il formato 3DS: le mesh sono azzurre, solidi e superfici grigi" loading=lazy></div><div class="comandi" hidden><button type="button" class="pieno">Schermo intero</button></div></div></section></div>
 
@@ -122,7 +122,7 @@ footer{text-align:center;color:var(--y);font-size:15px;padding:12px 0 0}
 <li>Segui i passaggi. Non serve la password di amministratore.</li>
 </ol>
 <p>Non disattivare l'antivirus o le protezioni di Windows. Se il file viene bloccato, fermati e segnalacelo.</p>
-<details><summary>Controlla che il file sia quello originale</summary><p>In PowerShell, <code>Get-FileHash</code> sul file scaricato deve dare questo codice SHA-256:<br><code>9f6a68f2c264e140e0529d5203b8ba4999b69ceae8afeba8af604c39c171f45e</code></p></details></section>
+<details><summary>Controlla che il file sia quello originale</summary><p>In PowerShell, <code>Get-FileHash</code> sul file scaricato deve dare questo codice SHA-256:<br><code>2ad2dd555d18067bcb63fa34b13dacc7178653208241539d089e1f58be094712</code></p></details></section>
 
 <section id="aggiornare"><h2>Aggiornamenti</h2>
 <p>Quando esce una versione nuova, l'app te lo dice in alto. Premi <b>Aggiorna</b>: l'app la scarica, la installa e si riapre. Log e impostazioni restano. Per controllare subito premi <b>Cerca aggiornamenti</b> nelle <b>Opzioni</b>.</p>

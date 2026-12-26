@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="it" data-tema="scuro"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Novità di CAD Drop Converter</title>
+<meta name="description" content="Cosa cambia in ogni versione di CAD Drop Converter.">
+<link rel="icon" href="icona.svg">
+<script>try{document.documentElement.dataset.tema=localStorage.tema=="chiaro"?"chiaro":"scuro"}catch{}</script>
+<style>
+:root{color-scheme:dark;--p:light-dark(#0b6660,#86dacf);--su:light-dark(#fff,#00312d);--t:light-dark(#ecf6f5,#1f3533);--f:light-dark(#fafafa,#121212);--c:light-dark(#fff,#1e1e1e);--l:light-dark(#e0e0e0,#3a3a3a);--x:light-dark(#212121,#ececec);--y:light-dark(#5f5f5f,#b0b0b0)}
+[data-tema=chiaro]{color-scheme:light}[data-tema=chiaro] .s,[data-tema=scuro] .c{display:none}
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{font:17px/1.6 Roboto,"Segoe UI",system-ui,sans-serif;margin:0;background:var(--f);color:var(--x)}
+a{color:var(--p)}p{margin:0 0 14px}b{font-weight:600}
+a:focus-visible,summary:focus-visible,button:focus-visible{outline:2px solid var(--p);outline-offset:3px;border-radius:4px}
+.tema{position:absolute;top:14px;right:16px}
+button{font:inherit;font-size:15px;color:var(--p);background:var(--c);border:1px solid var(--l);border-radius:8px;padding:8px 14px;min-height:40px;cursor:pointer}
+button:hover{background:var(--t)}
+section{background:var(--c);border:1px solid var(--l);border-radius:12px;padding:24px 28px;margin:0 0 20px}.griglia section{margin:0}
+section>:last-child{margin-bottom:0}
+h2{font-size:21px;font-weight:500;margin:0 0 12px}
+ol,ul{padding-left:24px;margin:0 0 14px}li{margin:0 0 8px}
+main{max-width:860px;margin:0 auto;padding:56px 20px 40px}
+h1{font-size:36px;font-weight:500;line-height:1.15;margin:20px 0 24px}
+h2{margin:0}.data{font-size:15px;color:var(--y);margin:2px 0 14px}
+summary{cursor:pointer}summary h2{display:inline}summary span{font-size:15px;color:var(--y);margin-left:10px}
+details[open] summary{margin-bottom:14px}section[id]{scroll-margin-top:16px}
+@media(max-width:720px){main{padding-top:64px}h1{font-size:30px}section{padding:20px 18px}}
+</style></head><body><button type="button" class="tema" hidden>Tema chiaro</button><main>
+<a href="./">CAD Drop Converter</a>
+<h1>Novità</h1>
+
+<section id="0.3.2"><h2>0.3.2 beta</h2>
+<p class="data">26 dicembre 2026</p>
+<ul>
+<li><b>Eliminazioni che si annullano.</b> Dopo "Elimina" compare "Annulla" per 4 secondi: il pezzo torna com'era. Vale anche Ctrl+Z.</li>
+<li><b>Quanti file esporti.</b> Con "File separati" il pulsante lo dice prima di salvare, per esempio "Esporta 21 file".</li>
+<li><b>Nomi più chiari.</b> "Togli" ora è "Elimina", "Mostra solo questo" è "Isola", "Inquadra tutto" è "Adatta alla vista". I comandi fanno le stesse cose di prima.</li>
+<li><b>Riepilogo corretto.</b> I pezzi non convertibili erano contati tra quelli esclusi da te. Ora hanno un conto a parte.</li>
+<li><b>Novità a portata di clic.</b> "Novità" nell'app apre questa pagina. Lo trovi accanto ad "Aggiorna" e nelle Opzioni.</li>
+</ul></section>
+
+<section id="0.3.1"><details><summary><h2>0.3.1 beta</h2><span>25 dicembre 2026</span></summary>
+<ul>
+<li><b>DWG di più versioni.</b> Apre i formati 2004, 2007, 2010, 2013 e 2018. Prima serviva il 2018.</li>
+<li><b>Interfaccia nuova.</b> Il modello occupa tutta la finestra, il tema può essere chiaro o scuro e un giro guidato mostra i comandi.</li>
+<li><b>Pezzi approssimati.</b> Se raccordi, sweep o loft superano 0,001 mm di scarto, il pezzo si può esportare lo stesso. L'app mostra lo scarto e chiede conferma.</li>
+<li><b>Più superfici.</b> Si convertono anche unioni, patch e coni a punta con un foro o un intaglio.</li>
+<li><b>Avvisi più chiari.</b> Testi più brevi, in italiano e in inglese.</li>
+</ul></details></section>
+
+<section id="0.2.3"><details><summary><h2>0.2.3 alpha</h2><span>23 dicembre 2026</span></summary>
+<ul>
+<li><b>Superfici e regioni.</b> L'app le esporta in STEP e 3DS come sono nel disegno, senza chiudere i buchi e senza dare spessore. Nell'elenco sono segnate "Aperto".</li>
+<li><b>Solidi fatti con sweep e loft.</b> Ora si convertono, se l'approssimazione scritta nel DWG è entro 0,001 mm. L'app li segnala.</li>
+<li><b>Mesh levigate da controllare.</b> Se alcune facce sono orientate al contrario, la forma può essere diversa da AutoCAD: l'app te lo dice.</li>
+</ul></details></section>
+
+<section id="0.2.2"><details><summary><h2>0.2.2 alpha</h2><span>23 dicembre 2026</span></summary>
+<ul>
+<li><b>Mesh e facce 3D.</b> L'app legge mesh, polyface mesh, polygon mesh e facce 3D e le esporta in 3DS. Le mesh levigate escono come in AutoCAD.</li>
+<li><b>Disegni di sole mesh.</b> L'app passa da sola al 3DS e te lo dice. Con lo STEP le mesh non compaiono, e una riga dice quante sono.</li>
+<li><b>Facce 3D riunite.</b> Quelle dello stesso layer che si toccano formano un pezzo solo. Con "Facce incluse" togli quelle che non vuoi.</li>
+</ul></details></section>
+
+<section id="0.2.1"><details><summary><h2>0.2.1 alpha</h2><span>22 dicembre 2026</span></summary>
+<ul>
+<li><b>Aggiornamenti dall'app.</b> Quando esce una versione nuova compare una riga in alto. Con "Aggiorna" l'app la scarica, si chiude, la installa e si riapre.</li>
+<li><b>Nuova finestra</b>, con tema chiaro e scuro come Windows. L'app ricorda formato, tolleranza, cartella e posizione della finestra.</li>
+<li><b>Pezzi da togliere.</b> Senza spunta un pezzo sparisce dalla vista e dal file. Cliccandolo nella vista puoi toglierlo o vedere solo quello.</li>
+<li><b>Più pezzi convertiti</b>, con correzioni su raccordi, tori e sfere nello STEP e sui pezzi grandi nel 3DS.</li>
+</ul></details></section>
+
+<section id="0.1.0"><details><summary><h2>0.1.0 alpha</h2><span>22 dicembre 2026</span></summary>
+<ul>
+<li>Apre i DWG in formato AutoCAD 2018 e mostra i solidi 3D.</li>
+<li>Esporta in STEP esatto o in 3DS con la tolleranza che scegli.</li>
+<li>Se un pezzo non si può convertire, dice quale e perché.</li>
+</ul></details></section>
+</main>
+<script>
+const radice=document.documentElement,tema=document.querySelector(".tema")
+const scrivi=()=>tema.textContent=radice.dataset.tema=="scuro"?"Tema chiaro":"Tema scuro"
+tema.onclick=()=>{radice.dataset.tema=radice.dataset.tema=="scuro"?"chiaro":"scuro";scrivi();try{localStorage.tema=radice.dataset.tema}catch{}}
+tema.hidden=false;scrivi()
+</script></body></html>
