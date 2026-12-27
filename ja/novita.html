@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ja" data-tema="scuro"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>新機能 · CAD Drop Converter</title>
+<meta name="description" content="CAD Drop Converter 0.4.1 の変更点。">
+<link rel="icon" href="../icona.svg">
+<script>try{document.documentElement.dataset.tema=localStorage.tema=="chiaro"?"chiaro":"scuro"}catch{}</script>
+<style>
+:root{color-scheme:dark;--p:light-dark(#0b6660,#86dacf);--su:light-dark(#fff,#00312d);--t:light-dark(#ecf6f5,#1f3533);--f:light-dark(#fafafa,#121212);--c:light-dark(#fff,#1e1e1e);--l:light-dark(#e0e0e0,#3a3a3a);--x:light-dark(#212121,#ececec);--y:light-dark(#5f5f5f,#b0b0b0)}
+[data-tema=chiaro]{color-scheme:light}[data-tema=chiaro] .s,[data-tema=scuro] .c{display:none}
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{font:17px/1.6 Roboto,"Segoe UI",system-ui,sans-serif;margin:0;background:var(--f);color:var(--x)}
+a{color:var(--p)}p{margin:0 0 14px}b{font-weight:600}
+a:focus-visible,summary:focus-visible,button:focus-visible{outline:2px solid var(--p);outline-offset:3px;border-radius:4px}
+.tema{position:absolute;top:14px;right:16px}
+button{font:inherit;font-size:15px;color:var(--p);background:var(--c);border:1px solid var(--l);border-radius:8px;padding:8px 14px;min-height:40px;cursor:pointer}
+button:hover{background:var(--t)}
+section{background:var(--c);border:1px solid var(--l);border-radius:12px;padding:24px 28px;margin:0 0 20px}.griglia section{margin:0}
+section>:last-child{margin-bottom:0}
+h2{font-size:21px;font-weight:500;margin:0 0 12px}
+ol,ul{padding-left:24px;margin:0 0 14px}li{margin:0 0 8px}
+main{max-width:860px;margin:0 auto;padding:56px 20px 40px}
+h1{font-size:36px;font-weight:500;line-height:1.15;margin:20px 0 24px}
+h2{margin:0}.data{font-size:15px;color:var(--y);margin:2px 0 14px}
+summary{cursor:pointer}summary h2{display:inline}summary span{font-size:15px;color:var(--y);margin-left:10px}
+details[open] summary{margin-bottom:14px}section[id]{scroll-margin-top:16px}section:first-of-type{scroll-margin-top:100vh}
+.lingue{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:15px;margin:14px 0 0}
+@media(max-width:720px){main{padding-top:64px}h1{font-size:30px}section{padding:20px 18px}}
+</style></head><body><button type="button" class="tema" hidden>ライトテーマ</button><main>
+<a href="./">CAD Drop Converter</a><nav class="sotto lingue" aria-label="Language"><a href="../novita.html" lang="it" hreflang="it">Italiano</a><a href="../en/novita.html" lang="en" hreflang="en">English</a><a href="../de/novita.html" lang="de" hreflang="de">Deutsch</a><a href="../es/novita.html" lang="es" hreflang="es">Español</a><a href="../fr/novita.html" lang="fr" hreflang="fr">Français</a><a href="../pt/novita.html" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a><a href="../zh_CN/novita.html" lang="zh-CN" hreflang="zh-CN">简体中文</a><b lang="ja">日本語</b><a href="../ar/novita.html" lang="ar" hreflang="ar">العربية</a></nav>
+<h1>新機能</h1>
+
+<section id="0.4.1"><h2>0.4.1 ベータ</h2>
+<p class="data">2026年12月27日</p>
+<ul>
+<li><b>複数の図面を同時に。</b>DWG はそれぞれのタブで開き、パーツや設定もタブごとに保たれます。誤って閉じたタブは「元に戻す」で開き直せます。</li>
+<li><b>ホーム。</b>ここに DWG をドロップするか、サムネイルから最近使ったファイルをもう一度開きます。「消去」を押すと一覧が削除されます。</li>
+<li><b>9 つの言語。</b>イタリア語、英語、ドイツ語、スペイン語、フランス語、ブラジルポルトガル語、簡体字中国語、日本語、アラビア語。言語は歯車のメニューで切り替えます。再起動は不要です。</li>
+<li><b>歯車のメニュー。</b>テーマ、キーボードショートカット、「問題を報告」、ライセンス、更新の確認はすべてここにあります。</li>
+<li><b>突然の終了。</b>言語やテーマを変えたときに、まれにアプリが終了することがあった不具合を修正しました。</li>
+</ul></section>
+<p><a href="../novita.html" lang="ja" hreflang="it">以前のバージョン（イタリア語）</a></p>
+</main>
+<script>
+const radice=document.documentElement,tema=document.querySelector(".tema")
+const scrivi=()=>tema.textContent=radice.dataset.tema=="scuro"?"ライトテーマ":"ダークテーマ"
+tema.onclick=()=>{radice.dataset.tema=radice.dataset.tema=="scuro"?"chiaro":"scuro";scrivi();try{localStorage.tema=radice.dataset.tema}catch{}}
+tema.hidden=false;scrivi()
+</script></body></html>

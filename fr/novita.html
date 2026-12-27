@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="fr" data-tema="scuro"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nouveautés · CAD Drop Converter</title>
+<meta name="description" content="Ce qui change dans CAD Drop Converter 0.4.1.">
+<link rel="icon" href="../icona.svg">
+<script>try{document.documentElement.dataset.tema=localStorage.tema=="chiaro"?"chiaro":"scuro"}catch{}</script>
+<style>
+:root{color-scheme:dark;--p:light-dark(#0b6660,#86dacf);--su:light-dark(#fff,#00312d);--t:light-dark(#ecf6f5,#1f3533);--f:light-dark(#fafafa,#121212);--c:light-dark(#fff,#1e1e1e);--l:light-dark(#e0e0e0,#3a3a3a);--x:light-dark(#212121,#ececec);--y:light-dark(#5f5f5f,#b0b0b0)}
+[data-tema=chiaro]{color-scheme:light}[data-tema=chiaro] .s,[data-tema=scuro] .c{display:none}
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{font:17px/1.6 Roboto,"Segoe UI",system-ui,sans-serif;margin:0;background:var(--f);color:var(--x)}
+a{color:var(--p)}p{margin:0 0 14px}b{font-weight:600}
+a:focus-visible,summary:focus-visible,button:focus-visible{outline:2px solid var(--p);outline-offset:3px;border-radius:4px}
+.tema{position:absolute;top:14px;right:16px}
+button{font:inherit;font-size:15px;color:var(--p);background:var(--c);border:1px solid var(--l);border-radius:8px;padding:8px 14px;min-height:40px;cursor:pointer}
+button:hover{background:var(--t)}
+section{background:var(--c);border:1px solid var(--l);border-radius:12px;padding:24px 28px;margin:0 0 20px}.griglia section{margin:0}
+section>:last-child{margin-bottom:0}
+h2{font-size:21px;font-weight:500;margin:0 0 12px}
+ol,ul{padding-left:24px;margin:0 0 14px}li{margin:0 0 8px}
+main{max-width:860px;margin:0 auto;padding:56px 20px 40px}
+h1{font-size:36px;font-weight:500;line-height:1.15;margin:20px 0 24px}
+h2{margin:0}.data{font-size:15px;color:var(--y);margin:2px 0 14px}
+summary{cursor:pointer}summary h2{display:inline}summary span{font-size:15px;color:var(--y);margin-left:10px}
+details[open] summary{margin-bottom:14px}section[id]{scroll-margin-top:16px}section:first-of-type{scroll-margin-top:100vh}
+.lingue{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:15px;margin:14px 0 0}
+@media(max-width:720px){main{padding-top:64px}h1{font-size:30px}section{padding:20px 18px}}
+</style></head><body><button type="button" class="tema" hidden>Thème clair</button><main>
+<a href="./">CAD Drop Converter</a><nav class="sotto lingue" aria-label="Language"><a href="../novita.html" lang="it" hreflang="it">Italiano</a><a href="../en/novita.html" lang="en" hreflang="en">English</a><a href="../de/novita.html" lang="de" hreflang="de">Deutsch</a><a href="../es/novita.html" lang="es" hreflang="es">Español</a><b lang="fr">Français</b><a href="../pt/novita.html" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a><a href="../zh_CN/novita.html" lang="zh-CN" hreflang="zh-CN">简体中文</a><a href="../ja/novita.html" lang="ja" hreflang="ja">日本語</a><a href="../ar/novita.html" lang="ar" hreflang="ar">العربية</a></nav>
+<h1>Nouveautés</h1>
+
+<section id="0.4.1"><h2>0.4.1 bêta</h2>
+<p class="data">27 décembre 2026</p>
+<ul>
+<li><b>Plusieurs dessins à la fois.</b> Chaque DWG s'ouvre dans un onglet, avec ses pièces et ses choix. Si vous en fermez un par erreur, « Annuler » le rouvre.</li>
+<li><b>Page d'accueil.</b> Déposez le DWG ici ou rouvrez un fichier récent depuis sa miniature. « Vider » efface la liste.</li>
+<li><b>Neuf langues.</b> Italien, anglais, allemand, espagnol, français, portugais du Brésil, chinois simplifié, japonais et arabe. La langue se change depuis l'engrenage, sans redémarrer.</li>
+<li><b>Menu de l'engrenage.</b> Thème, raccourcis clavier, « Signaler un problème », licences et recherche de mises à jour sont tous ici.</li>
+<li><b>Fermetures soudaines.</b> Correction d'une erreur rare qui pouvait fermer l'application en changeant de langue ou de thème.</li>
+</ul></section>
+<p><a href="../novita.html" lang="fr" hreflang="it">Versions précédentes (en italien)</a></p>
+</main>
+<script>
+const radice=document.documentElement,tema=document.querySelector(".tema")
+const scrivi=()=>tema.textContent=radice.dataset.tema=="scuro"?"Thème clair":"Thème sombre"
+tema.onclick=()=>{radice.dataset.tema=radice.dataset.tema=="scuro"?"chiaro":"scuro";scrivi();try{localStorage.tema=radice.dataset.tema}catch{}}
+tema.hidden=false;scrivi()
+</script></body></html>

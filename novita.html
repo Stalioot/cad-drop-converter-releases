@@ -22,21 +22,31 @@ main{max-width:860px;margin:0 auto;padding:56px 20px 40px}
 h1{font-size:36px;font-weight:500;line-height:1.15;margin:20px 0 24px}
 h2{margin:0}.data{font-size:15px;color:var(--y);margin:2px 0 14px}
 summary{cursor:pointer}summary h2{display:inline}summary span{font-size:15px;color:var(--y);margin-left:10px}
-details[open] summary{margin-bottom:14px}section[id]{scroll-margin-top:16px}
+details[open] summary{margin-bottom:14px}section[id]{scroll-margin-top:16px}section:first-of-type{scroll-margin-top:100vh}
+.lingue{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:15px;margin:14px 0 0}
 @media(max-width:720px){main{padding-top:64px}h1{font-size:30px}section{padding:20px 18px}}
 </style></head><body><button type="button" class="tema" hidden>Tema chiaro</button><main>
-<a href="./">CAD Drop Converter</a>
+<a href="./">CAD Drop Converter</a><nav class="sotto lingue" aria-label="Language"><b lang="it">Italiano</b><a href="en/novita.html" lang="en" hreflang="en">English</a><a href="de/novita.html" lang="de" hreflang="de">Deutsch</a><a href="es/novita.html" lang="es" hreflang="es">Español</a><a href="fr/novita.html" lang="fr" hreflang="fr">Français</a><a href="pt/novita.html" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a><a href="zh_CN/novita.html" lang="zh-CN" hreflang="zh-CN">简体中文</a><a href="ja/novita.html" lang="ja" hreflang="ja">日本語</a><a href="ar/novita.html" lang="ar" hreflang="ar">العربية</a></nav>
 <h1>Novità</h1>
 
-<section id="0.3.2"><h2>0.3.2 beta</h2>
-<p class="data">26 dicembre 2026</p>
+<section id="0.4.1"><h2>0.4.1 beta</h2>
+<p class="data">27 dicembre 2026</p>
+<ul>
+<li><b>Più disegni insieme.</b> Ogni DWG si apre in una scheda, con i suoi pezzi e le sue scelte. Se ne chiudi una per sbaglio, "Annulla" la riapre.</li>
+<li><b>Pagina iniziale.</b> Trascini qui il DWG o riapri un file recente dalla sua miniatura. "Svuota" cancella l'elenco.</li>
+<li><b>Nove lingue.</b> Italiano, inglese, tedesco, spagnolo, francese, portoghese del Brasile, cinese semplificato, giapponese e arabo. La lingua si cambia dall'ingranaggio, senza riavviare.</li>
+<li><b>Menu nell'ingranaggio.</b> Tema, scorciatoie da tastiera, "Segnala un problema", licenze e ricerca degli aggiornamenti stanno tutti qui.</li>
+<li><b>Chiusure improvvise.</b> Corretto un errore raro che poteva chiudere l'app cambiando lingua o tema.</li>
+</ul></section>
+
+<section id="0.3.2"><details><summary><h2>0.3.2 beta</h2><span>26 dicembre 2026</span></summary>
 <ul>
 <li><b>Eliminazioni che si annullano.</b> Dopo "Elimina" compare "Annulla" per 4 secondi: il pezzo torna com'era. Vale anche Ctrl+Z.</li>
 <li><b>Quanti file esporti.</b> Con "File separati" il pulsante lo dice prima di salvare, per esempio "Esporta 21 file".</li>
 <li><b>Nomi più chiari.</b> "Togli" ora è "Elimina", "Mostra solo questo" è "Isola", "Inquadra tutto" è "Adatta alla vista". I comandi fanno le stesse cose di prima.</li>
 <li><b>Riepilogo corretto.</b> I pezzi non convertibili erano contati tra quelli esclusi da te. Ora hanno un conto a parte.</li>
 <li><b>Novità a portata di clic.</b> "Novità" nell'app apre questa pagina. Lo trovi accanto ad "Aggiorna" e nelle Opzioni.</li>
-</ul></section>
+</ul></details></section>
 
 <section id="0.3.1"><details><summary><h2>0.3.1 beta</h2><span>25 dicembre 2026</span></summary>
 <ul>

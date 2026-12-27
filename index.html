@@ -5,6 +5,15 @@
 <meta property="og:title" content="CAD Drop Converter">
 <meta property="og:description" content="Converte i DWG in STEP e 3DS. Versione beta per Windows.">
 <meta property="og:image" content="https://stalioot.github.io/cad-drop-converter-releases/finestra.png">
+<link rel="alternate" hreflang="it" href="https://stalioot.github.io/cad-drop-converter-releases/">
+<link rel="alternate" hreflang="en" href="https://stalioot.github.io/cad-drop-converter-releases/en/">
+<link rel="alternate" hreflang="de" href="https://stalioot.github.io/cad-drop-converter-releases/de/">
+<link rel="alternate" hreflang="es" href="https://stalioot.github.io/cad-drop-converter-releases/es/">
+<link rel="alternate" hreflang="fr" href="https://stalioot.github.io/cad-drop-converter-releases/fr/">
+<link rel="alternate" hreflang="pt-BR" href="https://stalioot.github.io/cad-drop-converter-releases/pt/">
+<link rel="alternate" hreflang="zh-CN" href="https://stalioot.github.io/cad-drop-converter-releases/zh_CN/">
+<link rel="alternate" hreflang="ja" href="https://stalioot.github.io/cad-drop-converter-releases/ja/">
+<link rel="alternate" hreflang="ar" href="https://stalioot.github.io/cad-drop-converter-releases/ar/">
 <link rel="icon" href="icona.svg">
 <script>try{document.documentElement.dataset.tema=localStorage.tema=="chiaro"?"chiaro":"scuro"}catch{}</script>
 <style>
@@ -23,7 +32,7 @@ a:focus-visible,summary:focus-visible,button:focus-visible{outline:2px solid var
 .testa .sotto{font-size:15px;margin:14px auto 0}
 nav.sotto{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 24px}section[id]{scroll-margin-top:16px}
 img,video{max-width:100%}
-.tema{position:absolute;top:14px;right:16px}
+.tema{position:absolute;top:14px;inset-inline-end:16px}
 button{font:inherit;font-size:15px;color:var(--p);background:var(--c);border:1px solid var(--l);border-radius:8px;padding:8px 14px;min-height:40px;cursor:pointer}
 button:hover{background:var(--t)}
 .stretto{max-width:860px;margin-left:auto;margin-right:auto}
@@ -46,7 +55,7 @@ figcaption,.didascalia{font-size:15px;color:var(--y);margin:10px 0 0}
 section{background:var(--c);border:1px solid var(--l);border-radius:12px;padding:24px 28px;margin:0 0 20px}.griglia section{margin:0}
 section>:last-child{margin-bottom:0}
 h2{font-size:21px;font-weight:500;margin:0 0 12px}
-ol,ul{padding-left:24px;margin:0 0 14px}li{margin:0 0 8px}
+ol,ul{padding:0;padding-inline-start:24px;margin:0 0 14px}li{margin:0 0 8px}
 .nota{background:var(--t);border-radius:8px;padding:14px 18px}
 code{font:14px/1.5 Consolas,monospace;overflow-wrap:anywhere}
 summary{cursor:pointer;font-weight:500}details p{margin:10px 0 0}
@@ -58,12 +67,17 @@ footer{text-align:center;color:var(--y);font-size:15px;padding:12px 0 0}
 <header class="testa"><img src="icona.svg" alt="" width="88" height="88">
 <h1>CAD Drop Converter</h1>
 <p>Apri un DWG, scegli i pezzi e salvali in STEP o 3DS. Non servono altri programmi.</p>
-<a class="scarica" href="https://github.com/Stalioot/cad-drop-converter-releases/releases/download/v0.3.2-beta/CAD-Drop-Converter-0.3.2-beta-installer.exe"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11m-5-5 5 5 5-5M5 20h14"/></svg>Scarica la beta</a>
-<p class="sotto">Versione 0.3.2 beta · 78 MB · Windows 10 o 11 a 64 bit · Gratuita</p>
-<nav class="sotto" aria-label="Guide"><a href="#esempi">Esempi</a><a href="#installazione">Come si installa</a><a href="#aggiornare">Come si aggiorna</a><a href="novita.html">Novità</a><a href="guida.html">Guida per i tester</a><a href="#disinstallare">Come si disinstalla</a></nav></header>
+<a class="scarica" href="https://github.com/Stalioot/cad-drop-converter-releases/releases/download/v0.4.1-beta/CAD-Drop-Converter-0.4.1-beta-installer.exe"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11m-5-5 5 5 5-5M5 20h14"/></svg>Scarica la beta</a>
+<p class="sotto">Versione 0.4.1 beta · 79 MB · Windows 10 o 11 a 64 bit · Gratuita</p>
+<nav class="sotto" aria-label="Guide"><a href="#esempi">Esempi</a><a href="#installazione">Come si installa</a><a href="#aggiornare">Come si aggiorna</a><a href="novita.html">Novità</a><a href="guida.html">Guida per i tester</a><a href="#disinstallare">Come si disinstalla</a></nav><nav class="sotto lingue" aria-label="Language"><b lang="it">Italiano</b><a href="en/" lang="en" hreflang="en">English</a><a href="de/" lang="de" hreflang="de">Deutsch</a><a href="es/" lang="es" hreflang="es">Español</a><a href="fr/" lang="fr" hreflang="fr">Français</a><a href="pt/" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a><a href="zh_CN/" lang="zh-CN" hreflang="zh-CN">简体中文</a><a href="ja/" lang="ja" hreflang="ja">日本語</a><a href="ar/" lang="ar" hreflang="ar">العربية</a></nav></header>
 
 <div class="grande"><div class="clip" data-clip="uso"><div class="schermo" style="aspect-ratio:1560/1020"><img class="s" src="immagini/uso-scuro.webp" width="1560" height="1020" alt="La finestra dell'app con una staffa: a sinistra l'elenco dei pezzi, al centro il modello 3D, in basso formato ed esportazione"><img class="c" src="immagini/uso-chiaro.webp" width="1560" height="1020" alt="La finestra dell'app con una staffa: a sinistra l'elenco dei pezzi, al centro il modello 3D, in basso formato ed esportazione" loading=lazy></div><div class="comandi" hidden><button type="button" class="pieno">Schermo intero</button></div></div>
-<p class="didascalia">Trascini il DWG nella finestra, giri il modello e lo esporti in STEP. La ripresa è dell'app 0.3.2 a velocità normale; il puntatore è aggiunto e manca il passaggio in cui scegli dove salvare. I disegni più complessi richiedono più tempo.</p></div>
+<p class="didascalia">Trascini il DWG nella finestra, giri il modello e lo esporti in STEP. La ripresa è dell'app 0.4.1 a velocità normale; il puntatore è aggiunto e manca il passaggio in cui scegli dove salvare. I disegni più complessi richiedono più tempo.</p></div>
+
+<div class="fianco volta"><div class="testo"><h2 class="capo">Tieni aperti più disegni</h2>
+<p>Ogni DWG si apre in una scheda, con i suoi pezzi e le sue scelte. Se ne chiudi una per sbaglio, <b>Annulla</b> la riapre.</p>
+<p>La pagina iniziale mostra gli ultimi file aperti: clicchi la miniatura e il disegno torna. <b>Svuota</b> cancella l'elenco.</p></div>
+<div class="clip" data-clip="schede"><div class="schermo" style="aspect-ratio:1350/930"><img class="s" src="immagini/schede-scuro.webp" width="1350" height="930" alt="Due disegni aperti in due schede: in alto le linguette con i nomi dei file" loading=lazy><img class="c" src="immagini/schede-chiaro.webp" width="1350" height="930" alt="Due disegni aperti in due schede: in alto le linguette con i nomi dei file" loading=lazy></div><div class="comandi" hidden><button type="button" class="pieno">Schermo intero</button></div></div></div>
 
 <div class="fianco"><div class="testo"><h2 class="capo">Esporti solo i pezzi che ti servono</h2>
 <p>Clicca un pezzo e premi <b>Elimina</b>: esce dalla vista e dal file. Hai qualche secondo per premere <b>Annulla</b>. Il DWG non cambia.</p>
@@ -101,10 +115,10 @@ footer{text-align:center;color:var(--y);font-size:15px;padding:12px 0 0}
 
 <div class="fianco volta" style="margin-top:56px"><div class="testo"><h2 class="capo">Se un pezzo non si converte, lo sai prima</h2>
 <p>In questo disegno una superficie contiene un'elica, che l'app non supporta ancora. L'elenco la segna <b>Non convertibile</b> e indica il motivo. Gli altri dieci pezzi si esportano.</p></div>
-<div class="foto"><img class="s" src="immagini/errore-scuro.webp" width="1350" height="930" alt="L'elenco dei pezzi con una superficie segnata Non convertibile e il motivo: contiene elementi non ancora supportati, eliche" loading=lazy><img class="c" src="immagini/errore-chiaro.webp" width="1350" height="930" alt="L'elenco dei pezzi con una superficie segnata Non convertibile e il motivo: contiene elementi non ancora supportati, eliche" loading=lazy></div></div>
+<div class="foto"><img class="s" src="immagini/errore-it-scuro.webp" width="1350" height="930" alt="L'elenco dei pezzi con una superficie segnata Non convertibile e il motivo: contiene elementi non ancora supportati, eliche" loading=lazy><img class="c" src="immagini/errore-it-chiaro.webp" width="1350" height="930" alt="L'elenco dei pezzi con una superficie segnata Non convertibile e il motivo: contiene elementi non ancora supportati, eliche" loading=lazy></div></div>
 
-<h2 class="capo">Tema scuro o chiaro</h2><p>L'app segue Windows, oppure scegli il tema nelle <b>Opzioni</b>.</p>
-<div class="coppia"><figure class="foto"><img src="immagini/tema-scuro.webp" width="1560" height="1020" loading="lazy" alt="L'app con il tema scuro e le Opzioni aperte"></figure><figure class="foto"><img src="immagini/tema-chiaro.webp" width="1560" height="1020" loading="lazy" alt="La stessa finestra con il tema chiaro"></figure></div>
+<h2 class="capo">Tema e lingua</h2><p>L'app segue Windows, oppure scegli il tema dal menu dell'<b>ingranaggio</b>. Nello stesso menu scegli una delle nove lingue, senza riavviare.</p>
+<div class="coppia"><figure class="foto"><img src="immagini/tema-it-scuro.webp" width="1560" height="1020" loading="lazy" alt="L'app con il tema scuro e il menu aperto"></figure><figure class="foto"><img src="immagini/tema-it-chiaro.webp" width="1560" height="1020" loading="lazy" alt="La stessa finestra con il tema chiaro"></figure></div>
 
 <div class="stretto">
 <section><h2>Prima di provarla</h2>
@@ -122,10 +136,10 @@ footer{text-align:center;color:var(--y);font-size:15px;padding:12px 0 0}
 <li>Segui i passaggi. Non serve la password di amministratore.</li>
 </ol>
 <p>Non disattivare l'antivirus o le protezioni di Windows. Se il file viene bloccato, fermati e segnalacelo.</p>
-<details><summary>Controlla che il file sia quello originale</summary><p>In PowerShell, <code>Get-FileHash</code> sul file scaricato deve dare questo codice SHA-256:<br><code>2ad2dd555d18067bcb63fa34b13dacc7178653208241539d089e1f58be094712</code></p></details></section>
+<details><summary>Controlla che il file sia quello originale</summary><p>In PowerShell, <code>Get-FileHash</code> sul file scaricato deve dare questo codice SHA-256:<br><code>45c8a571c0f28469ba949d2c2b36fd5c5f14f6137153679da6292ae70700c00c</code></p></details></section>
 
 <section id="aggiornare"><h2>Aggiornamenti</h2>
-<p>Quando esce una versione nuova, l'app te lo dice in alto. Premi <b>Aggiorna</b>: l'app la scarica, la installa e si riapre. Log e impostazioni restano. Per controllare subito premi <b>Cerca aggiornamenti</b> nelle <b>Opzioni</b>.</p>
+<p>Quando esce una versione nuova, l'app te lo dice in alto. Premi <b>Aggiorna</b>: l'app la scarica, la installa e si riapre. Log e impostazioni restano. Per controllare subito scegli <b>Informazioni su CAD Drop Converter</b> dal menu dell'<b>ingranaggio</b> e premi <b>Cerca aggiornamenti</b>.</p>
 <p>La <b>0.1.0</b> non si aggiorna da sola: chiudila e avvia il nuovo installer. Non serve disinstallarla.</p></section>
 
 <section><h2>Raccontaci com'è andata</h2>
@@ -134,13 +148,13 @@ footer{text-align:center;color:var(--y);font-size:15px;padding:12px 0 0}
 
 <section id="disinstallare"><h2>Disinstallare ed eliminare tutto</h2>
 <ol>
-<li>Se devi ancora inviarci un log, premi <b>Salva log</b> nelle <b>Opzioni</b> dell'app: la disinstallazione cancella quelli interni.</li>
+<li>Se devi ancora inviarci un log, scegli <b>Segnala un problema</b> dall'<b>ingranaggio</b> e premi <b>Salva log</b>: la disinstallazione cancella quelli interni.</li>
 <li>Chiudi CAD Drop Converter.</li>
 <li>Apri le <b>Impostazioni</b> di Windows, poi <b>App</b> e <b>App installate</b>. In Windows 10 la voce si chiama <b>App e funzionalità</b>.</li>
 <li>Cerca <b>CAD Drop Converter</b>. In Windows 11 premi i tre puntini accanto al nome e scegli <b>Disinstalla</b>; in Windows 10 clicca sul nome e poi <b>Disinstalla</b>.</li>
 <li>Conferma. Non serve la password di amministratore.</li>
 </ol>
-<p>Windows toglie l'app, le icone, i log interni e le impostazioni. Restano solo questi file, che puoi cancellare a mano:</p>
+<p>Windows toglie l'app, le icone, l'elenco dei file recenti, i log interni e le impostazioni. Restano solo questi file, che puoi cancellare a mano:</p>
 <ul>
 <li>l'installer scaricato, di solito nella cartella <b>Download</b>: il nome inizia con <b>CAD-Drop-Converter</b>;</li>
 <li>i log che hai salvato tu: il nome inizia con <b>cad-drop-converter-log</b>;</li>
