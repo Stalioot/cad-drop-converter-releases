@@ -21,7 +21,7 @@ ol,ul{padding-left:24px;margin:0 0 14px}li{margin:0 0 8px}
 main{max-width:860px;margin:0 auto;padding:56px 20px 40px}
 h1{font-size:36px;font-weight:500;line-height:1.15;margin:20px 0 24px}
 h2{margin:0}.data{font-size:15px;color:var(--y);margin:2px 0 14px}
-summary{cursor:pointer}summary h2{display:inline}summary span{font-size:15px;color:var(--y);margin-left:10px}
+summary{cursor:pointer}summary h2{display:inline}summary span{font-size:15px;color:var(--y);margin-inline-start:10px}
 details[open] summary{margin-bottom:14px}section[id]{scroll-margin-top:16px}section:first-of-type{scroll-margin-top:100vh}
 @media(max-width:720px){main{padding-top:64px}h1{font-size:30px}section{padding:20px 18px}}
 .alto{position:absolute;top:14px;inset-inline-end:16px;z-index:2;display:flex;gap:8px}.alto .tema{position:static}
@@ -33,8 +33,18 @@ details.lingua{position:relative;border:0;font-size:15px;width:max-content}detai
 <a href="./">CAD Drop Converter</a>
 <h1>Novidades</h1>
 
-<section id="0.5.1"><h2>0.5.1 beta</h2>
+<section id="0.6.1"><h2>0.6.1 beta</h2>
 <p class="data">28 de dezembro de 2026</p>
+<ul>
+<li><b>DXF na entrada.</b> A partir do formato 2004 o resultado é o mesmo do DWG: sólidos, superfícies, malhas, cores e unidades. Os DXF 2000 perdem algumas cores, varreduras e lofts. Os R12 contêm somente malhas e faces 3D.</li>
+<li><b>IGES na entrada.</b> O app abre arquivos .iges e .igs. As faces soltas continuam sendo superfícies: o app não as costura em um sólido.</li>
+<li><b>Uma face com defeito não bloqueia mais as outras.</b> Nos formatos de malha, antes a peça inteira ficava de fora. Agora o app exporta as faces soltas que consegue converter e diz quantas faltam e por quê.</li>
+<li><b>STEP em polegadas.</b> Algumas peças válidas apareciam como não conversíveis. Corrigido.</li>
+<li><b>3MF do PrusaSlicer.</b> Um aviso diz se há volumes negativos, modificadores ou suportes: no app eles são maciços.</li>
+<li><b>Limite de memória.</b> A conversão usa no máximo metade da memória do PC, ou 2 GB se a metade for menor. Um arquivo danificado não pode mais ocupá-la toda.</li>
+</ul></section>
+
+<section id="0.5.1"><details><summary><h2>0.5.1 beta</h2><span>28 de dezembro de 2026</span></summary>
 <ul>
 <li><b>Sete formatos de saída.</b> IGES, STL, 3MF, OBJ e glTF se juntam a STEP e 3DS. O formato é escolhido em um menu embaixo.</li>
 <li><b>STEP e malhas na entrada.</b> Além de DWG, o app abre STEP (.step e .stp), STL, OBJ, 3DS e 3MF. Cada arquivo pode ter até 500 MB, e as malhas até 2 milhões de triângulos.</li>
@@ -42,7 +52,7 @@ details.lingua{position:relative;border:0;font-size:15px;width:max-content}detai
 <li><b>Todas as guias de uma vez.</b> Com pelo menos dois desenhos abertos, clique na seta ao lado de “Exportar” e escolha “Exportar todas as guias”. No fim, um resumo diz o que foi salvo.</li>
 <li><b>Abrir com.</b> No Explorador de Arquivos, clique em um arquivo com o botão direito e escolha “Abrir com”, CAD Drop Converter. Se o app já estiver aberto, o arquivo vira uma guia. O seu programa padrão não muda.</li>
 <li><b>Ícones no alto.</b> Depois de uma troca de tema, podiam ficar com as cores anteriores. Corrigido.</li>
-</ul></section>
+</ul></details></section>
 
 <section id="0.4.1"><details><summary><h2>0.4.1 beta</h2><span>27 de dezembro de 2026</span></summary>
 <ul>

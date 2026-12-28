@@ -1,9 +1,9 @@
 <!DOCTYPE html>
 <html lang="de" data-tema="scuro"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>CAD Drop Converter: konvertiert DWG, STEP und Netze</title>
-<meta name="description" content="Kostenlose App für Windows, die DWG-, STEP-, STL-, OBJ-, 3DS- und 3MF-Dateien öffnet und in STEP, IGES, STL, 3MF, 3DS, OBJ und glTF konvertiert. Betaversion.">
+<title>CAD Drop Converter: konvertiert DWG, DXF, STEP, IGES und Netze</title>
+<meta name="description" content="Kostenlose App für Windows, die DWG-, DXF-, STEP-, IGES-, STL-, OBJ-, 3DS- und 3MF-Dateien öffnet und in STEP, IGES, STL, 3MF, 3DS, OBJ und glTF konvertiert. Betaversion.">
 <meta property="og:title" content="CAD Drop Converter">
-<meta property="og:description" content="Konvertiert DWG, STEP und Netze in sieben Formate. Betaversion für Windows.">
+<meta property="og:description" content="Konvertiert DWG, DXF, STEP, IGES und Netze in sieben Formate. Betaversion für Windows.">
 <meta property="og:image" content="https://stalioot.github.io/cad-drop-converter-releases/finestra.png">
 <link rel="alternate" hreflang="it" href="https://stalioot.github.io/cad-drop-converter-releases/">
 <link rel="alternate" hreflang="en" href="https://stalioot.github.io/cad-drop-converter-releases/en/">
@@ -71,9 +71,9 @@ details.lingua{position:relative;border:0;font-size:15px;width:max-content}detai
 </style></head><body><div class="alto"><details class="lingua"><summary aria-label="Language: Deutsch"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-5 5-5 13 0 18M12 3c5 5 5 13 0 18"/></svg>Deutsch<svg class="giu" aria-hidden="true" width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m2 4 4 4 4-4"/></svg></summary><nav aria-label="Language"><a href="../" lang="it" hreflang="it">Italiano</a><a href="../en/" lang="en" hreflang="en">English</a><b lang="de" aria-current="page">Deutsch</b><a href="../es/" lang="es" hreflang="es">Español</a><a href="../fr/" lang="fr" hreflang="fr">Français</a><a href="../pt/" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a><a href="../zh_CN/" lang="zh-CN" hreflang="zh-CN">简体中文</a><a href="../ja/" lang="ja" hreflang="ja">日本語</a><a href="../ar/" lang="ar" hreflang="ar">العربية</a></nav></details><button type="button" class="tema" hidden>Helles Design</button></div><main>
 <header class="testa"><img src="../icona.svg" alt="" width="88" height="88">
 <h1>CAD Drop Converter</h1>
-<p>Öffnen Sie eine DWG, eine STEP-Datei oder ein Netz, wählen Sie die Teile aus und speichern Sie sie in einem von sieben Formaten. Andere Programme brauchen Sie nicht.</p>
-<a class="scarica" href="https://github.com/Stalioot/cad-drop-converter-releases/releases/download/v0.5.1-beta/CAD-Drop-Converter-0.5.1-beta-installer.exe"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11m-5-5 5 5 5-5M5 20h14"/></svg>Beta herunterladen</a>
-<p class="sotto">Version 0.5.1 Beta · 80 MB · Windows 10 oder 11 mit 64 Bit · Kostenlos</p>
+<p>Öffnen Sie eine DWG-, DXF-, STEP-, IGES- oder Netzdatei, wählen Sie die Teile aus und speichern Sie sie in einem von sieben Formaten. Andere Programme brauchen Sie nicht.</p>
+<a class="scarica" href="https://github.com/Stalioot/cad-drop-converter-releases/releases/download/v0.6.1-beta/CAD-Drop-Converter-0.6.1-beta-installer.exe"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11m-5-5 5 5 5-5M5 20h14"/></svg>Beta herunterladen</a>
+<p class="sotto">Version 0.6.1 Beta · 80 MB · Windows 10 oder 11 mit 64 Bit · Kostenlos</p>
 <nav class="sotto" aria-label="Anleitungen"><a href="#esempi">Beispiele</a><a href="#installazione">Installieren</a><a href="#aggiornare">Aktualisieren</a><a href="novita.html">Neuerungen</a><a href="guida.html">Anleitung für Tester</a><a href="#disinstallare">Deinstallieren</a></nav></header>
 
 <div class="grande"><div class="clip" data-clip="uso"><div class="schermo" style="aspect-ratio:1560/1020"><img class="s" src="../immagini/uso-scuro.webp" width="1560" height="1020" alt="Das Fenster der App mit einem Winkel: links die Teileliste, in der Mitte das 3D-Modell, unten Format und Export"><img class="c" src="../immagini/uso-chiaro.webp" width="1560" height="1020" alt="Das Fenster der App mit einem Winkel: links die Teileliste, in der Mitte das 3D-Modell, unten Format und Export" loading=lazy></div><div class="comandi" hidden><button type="button" class="pieno">Vollbild</button></div></div>
@@ -135,8 +135,8 @@ details.lingua{position:relative;border:0;font-size:15px;width:max-content}detai
 <div class="stretto">
 <section><h2>Vor dem Ausprobieren</h2>
 <ul>
-<li>Die App öffnet <b>DWG-Dateien in den Formaten 2004, 2007, 2010, 2013 und 2018</b>, die AutoCAD ab 2004 verwendet, sowie <b>STEP- (.step und .stp), STL-, OBJ-, 3DS- und 3MF-Dateien</b>.</li>
-<li>STEP-, STL-, OBJ-, 3DS- und 3MF-Dateien dürfen bis zu 500 MB groß sein, Netze bis zu 2 Millionen Dreiecke haben.</li>
+<li>Die App öffnet <b>DWG-Dateien in den Formaten 2004, 2007, 2010, 2013 und 2018</b>, die AutoCAD ab 2004 verwendet, sowie <b>DXF-, STEP- (.step und .stp), IGES- (.iges und .igs), STL-, OBJ-, 3DS- und 3MF-Dateien</b>.</li>
+<li>DXF-, STEP-, IGES-, STL-, OBJ-, 3DS- und 3MF-Dateien dürfen bis zu 500 MB groß sein, Netze bis zu 2 Millionen Dreiecke haben.</li>
 <li>Sie exportiert <b>3D-Volumenkörper, Flächen und Regionen</b> in alle sieben Formate, <b>Netze und 3D-Flächen</b> nur in STL, 3MF, 3DS, OBJ und glTF. Linien, Texte und Objekte mit Objekthöhe bleiben draußen.</li>
 <li>Ihre Zeichnungen bleiben auf Ihrem PC. Die App verbindet sich nur mit dem Internet, um nach einer neuen Version zu suchen und sie herunterzuladen, wenn Sie <b>Aktualisieren</b> wählen.</li>
 </ul>
@@ -149,7 +149,7 @@ details.lingua{position:relative;border:0;font-size:15px;width:max-content}detai
 <li>Folgen Sie den Schritten. Das Administratorkennwort brauchen Sie nicht.</li>
 </ol>
 <p>Schalten Sie weder den Virenschutz noch die Schutzfunktionen von Windows aus. Wenn die Datei blockiert wird, brechen Sie ab und melden Sie es uns.</p>
-<details><summary>Prüfen Sie, ob die Datei das Original ist</summary><p>In PowerShell muss <code>Get-FileHash</code> für die heruntergeladene Datei diesen SHA-256-Code ergeben:<br><code>9aeb6dc8baa670991e2fd9ae2b156e24ff62a26edd6868ee6aa5933007c852ce</code></p></details></section>
+<details><summary>Prüfen Sie, ob die Datei das Original ist</summary><p>In PowerShell muss <code>Get-FileHash</code> für die heruntergeladene Datei diesen SHA-256-Code ergeben:<br><code>3817d64e5c3feb6e2ab237f9db923bd51a059162381ce9179f925b6ed9c36d85</code></p></details></section>
 
 <section id="aggiornare"><h2>Updates</h2>
 <p>Wenn es eine neue Version gibt, sagt es Ihnen die App oben im Fenster. Wählen Sie <b>Aktualisieren</b>: Die App lädt sie herunter, installiert sie und öffnet sich wieder. Protokolle und Einstellungen bleiben. Um sofort zu suchen, wählen Sie im Menü des <b>Zahnrads</b> <b>Über CAD Drop Converter</b> und dann <b>Nach Updates suchen</b>.</p>

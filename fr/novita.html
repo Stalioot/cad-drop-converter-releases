@@ -21,7 +21,7 @@ ol,ul{padding-left:24px;margin:0 0 14px}li{margin:0 0 8px}
 main{max-width:860px;margin:0 auto;padding:56px 20px 40px}
 h1{font-size:36px;font-weight:500;line-height:1.15;margin:20px 0 24px}
 h2{margin:0}.data{font-size:15px;color:var(--y);margin:2px 0 14px}
-summary{cursor:pointer}summary h2{display:inline}summary span{font-size:15px;color:var(--y);margin-left:10px}
+summary{cursor:pointer}summary h2{display:inline}summary span{font-size:15px;color:var(--y);margin-inline-start:10px}
 details[open] summary{margin-bottom:14px}section[id]{scroll-margin-top:16px}section:first-of-type{scroll-margin-top:100vh}
 @media(max-width:720px){main{padding-top:64px}h1{font-size:30px}section{padding:20px 18px}}
 .alto{position:absolute;top:14px;inset-inline-end:16px;z-index:2;display:flex;gap:8px}.alto .tema{position:static}
@@ -33,8 +33,18 @@ details.lingua{position:relative;border:0;font-size:15px;width:max-content}detai
 <a href="./">CAD Drop Converter</a>
 <h1>Nouveautés</h1>
 
-<section id="0.5.1"><h2>0.5.1 bêta</h2>
+<section id="0.6.1"><h2>0.6.1 bêta</h2>
 <p class="data">28 décembre 2026</p>
+<ul>
+<li><b>DXF en entrée.</b> À partir du format 2004, le résultat est le même qu'avec le DWG : solides, surfaces, maillages, couleurs et unités. Les DXF 2000 perdent certaines couleurs, certains balayages et lissages. Les R12 ne contiennent que des maillages et des faces 3D.</li>
+<li><b>IGES en entrée.</b> L'application ouvre les fichiers .iges et .igs. Les faces séparées restent des surfaces : l'application ne les coud pas en un solide.</li>
+<li><b>Une face défectueuse ne bloque plus les autres.</b> Dans les formats de maillage, toute la pièce était laissée de côté. Maintenant l'application exporte les faces séparées qu'elle peut convertir et indique combien il en manque et pourquoi.</li>
+<li><b>STEP en pouces.</b> Certaines pièces valides étaient signalées comme non convertibles. Corrigé.</li>
+<li><b>3MF de PrusaSlicer.</b> Un avis indique s'il y a des volumes négatifs, des modificateurs ou des supports : dans l'application, ils sont pleins.</li>
+<li><b>Limite de mémoire.</b> La conversion utilise au plus la moitié de la mémoire du PC, ou 2 Go si la moitié est inférieure. Un fichier endommagé ne peut plus la remplir entièrement.</li>
+</ul></section>
+
+<section id="0.5.1"><details><summary><h2>0.5.1 bêta</h2><span>28 décembre 2026</span></summary>
 <ul>
 <li><b>Sept formats d'export.</b> IGES, STL, 3MF, OBJ et glTF s'ajoutent à STEP et 3DS. Le format se choisit dans un menu en bas.</li>
 <li><b>STEP et maillages en entrée.</b> En plus des DWG, l'application ouvre STEP (.step et .stp), STL, OBJ, 3DS et 3MF. Chaque fichier peut atteindre 500 Mo, et les maillages 2 millions de triangles.</li>
@@ -42,7 +52,7 @@ details.lingua{position:relative;border:0;font-size:15px;width:max-content}detai
 <li><b>Tous les onglets à la fois.</b> Avec au moins deux dessins ouverts, cliquez sur la flèche à côté d'« Exporter » et choisissez « Exporter tous les onglets ». À la fin, un résumé indique ce qui a été enregistré.</li>
 <li><b>Ouvrir avec.</b> Dans l'Explorateur de fichiers, faites un clic droit sur un fichier et choisissez « Ouvrir avec », CAD Drop Converter. Si l'application est déjà ouverte, le fichier devient un onglet. Votre programme par défaut ne change pas.</li>
 <li><b>Icônes en haut.</b> Après un changement de thème, elles pouvaient garder les anciennes couleurs. Corrigé.</li>
-</ul></section>
+</ul></details></section>
 
 <section id="0.4.1"><details><summary><h2>0.4.1 bêta</h2><span>27 décembre 2026</span></summary>
 <ul>

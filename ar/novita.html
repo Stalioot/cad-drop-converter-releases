@@ -21,7 +21,7 @@ ol,ul{padding-left:24px;margin:0 0 14px}li{margin:0 0 8px}
 main{max-width:860px;margin:0 auto;padding:56px 20px 40px}
 h1{font-size:36px;font-weight:500;line-height:1.15;margin:20px 0 24px}
 h2{margin:0}.data{font-size:15px;color:var(--y);margin:2px 0 14px}
-summary{cursor:pointer}summary h2{display:inline}summary span{font-size:15px;color:var(--y);margin-left:10px}
+summary{cursor:pointer}summary h2{display:inline}summary span{font-size:15px;color:var(--y);margin-inline-start:10px}
 details[open] summary{margin-bottom:14px}section[id]{scroll-margin-top:16px}section:first-of-type{scroll-margin-top:100vh}
 @media(max-width:720px){main{padding-top:64px}h1{font-size:30px}section{padding:20px 18px}}
 .alto{position:absolute;top:14px;inset-inline-end:16px;z-index:2;display:flex;gap:8px}.alto .tema{position:static}
@@ -33,8 +33,18 @@ details.lingua{position:relative;border:0;font-size:15px;width:max-content}detai
 <a href="./">CAD Drop Converter</a>
 <h1>ما الجديد</h1>
 
-<section id="0.5.1"><h2><bdi dir="ltr">0.5.1 beta</bdi></h2>
+<section id="0.6.1"><h2><bdi dir="ltr">0.6.1 beta</bdi></h2>
 <p class="data">28 ديسمبر 2026</p>
+<ul>
+<li><b>فتح ملفات DXF.</b> بدءًا من تنسيق 2004 تكون النتيجة مثل DWG: المجسمات والأسطح والشبكات والألوان والوحدات. تفقد ملفات DXF 2000 بعض الألوان وبعض أسطح sweep وloft. ولا تحتوي ملفات R12 إلا على الشبكات والأوجه ثلاثية الأبعاد.</li>
+<li><b>فتح ملفات IGES.</b> يفتح التطبيق ملفات <bdi dir="ltr">.iges</bdi> و<bdi dir="ltr">.igs</bdi>. تبقى الأوجه المنفصلة أسطحًا: لا يخيطها التطبيق في مجسم.</li>
+<li><b>وجه واحد معيب لا يمنع تصدير غيره.</b> في تنسيقات الشبكات كانت القطعة كلها تُستبعد. الآن يصدّر التطبيق الأوجه المنفصلة التي يستطيع تحويلها، ويذكر عدد الأوجه الناقصة والسبب.</li>
+<li><b>ملفات STEP بالبوصة.</b> كانت بعض القطع الصالحة تظهر على أنها غير قابلة للتحويل. أُصلح ذلك.</li>
+<li><b>ملفات 3MF من PrusaSlicer.</b> يظهر تنبيه إذا كانت فيها أحجام سالبة أو معدِّلات أو دعامات: تكون مصمتة في التطبيق.</li>
+<li><b>حد للذاكرة.</b> يستخدم التحويل نصف ذاكرة الحاسوب على الأكثر، أو <bdi dir="ltr">2 GB</bdi> إذا كان النصف أقل. لم يعد بإمكان ملف تالف أن يملأها كلها.</li>
+</ul></section>
+
+<section id="0.5.1"><details><summary><h2><bdi dir="ltr">0.5.1 beta</bdi></h2><span>28 ديسمبر 2026</span></summary>
 <ul>
 <li><b>سبعة تنسيقات للتصدير.</b> تنضم تنسيقات IGES وSTL و3MF وOBJ وglTF إلى STEP و3DS. تختار التنسيق من قائمة في الأسفل.</li>
 <li><b>فتح ملفات STEP والشبكات.</b> إلى جانب DWG، يفتح التطبيق ملفات STEP (<bdi dir="ltr">.step</bdi> و<bdi dir="ltr">.stp</bdi>) وSTL وOBJ و3DS و3MF. الحد الأقصى لكل ملف <bdi dir="ltr">500 MB</bdi>، وللشبكات مليونا مثلث.</li>
@@ -42,7 +52,7 @@ details.lingua{position:relative;border:0;font-size:15px;width:max-content}detai
 <li><b>كل علامات التبويب معًا.</b> عند فتح رسمين على الأقل، اضغط السهم بجانب «تصدير» واختر «تصدير كل علامات التبويب». في النهاية يذكر ملخص ما حُفظ.</li>
 <li><b>فتح باستخدام.</b> في مستكشف الملفات انقر ملفًا بزر الفأرة الأيمن واختر «فتح باستخدام» ثم CAD Drop Converter. إذا كان التطبيق مفتوحًا، يصبح الملف علامة تبويب. لا يتغير برنامجك الافتراضي.</li>
 <li><b>الأيقونات في الأعلى.</b> بعد تغيير المظهر كانت قد تبقى بالألوان السابقة. أُصلح ذلك.</li>
-</ul></section>
+</ul></details></section>
 
 <section id="0.4.1"><details><summary><h2><bdi dir="ltr">0.4.1 beta</bdi></h2><span>27 ديسمبر 2026</span></summary>
 <ul>

@@ -21,7 +21,7 @@ ol,ul{padding-left:24px;margin:0 0 14px}li{margin:0 0 8px}
 main{max-width:860px;margin:0 auto;padding:56px 20px 40px}
 h1{font-size:36px;font-weight:500;line-height:1.15;margin:20px 0 24px}
 h2{margin:0}.data{font-size:15px;color:var(--y);margin:2px 0 14px}
-summary{cursor:pointer}summary h2{display:inline}summary span{font-size:15px;color:var(--y);margin-left:10px}
+summary{cursor:pointer}summary h2{display:inline}summary span{font-size:15px;color:var(--y);margin-inline-start:10px}
 details[open] summary{margin-bottom:14px}section[id]{scroll-margin-top:16px}section:first-of-type{scroll-margin-top:100vh}
 @media(max-width:720px){main{padding-top:64px}h1{font-size:30px}section{padding:20px 18px}}
 .alto{position:absolute;top:14px;inset-inline-end:16px;z-index:2;display:flex;gap:8px}.alto .tema{position:static}
@@ -33,8 +33,18 @@ details.lingua{position:relative;border:0;font-size:15px;width:max-content}detai
 <a href="./">CAD Drop Converter</a>
 <h1>Neuerungen</h1>
 
-<section id="0.5.1"><h2>0.5.1 Beta</h2>
+<section id="0.6.1"><h2>0.6.1 Beta</h2>
 <p class="data">28. Dezember 2026</p>
+<ul>
+<li><b>DXF öffnen.</b> Ab dem Format 2004 ist das Ergebnis dasselbe wie bei der DWG: Volumenkörper, Flächen, Netze, Farben und Einheiten. DXF-Dateien im Format 2000 verlieren einige Farben, Sweeps und Anhebungen. Im Format R12 enthalten sie nur Netze und 3D-Flächen.</li>
+<li><b>IGES öffnen.</b> Die App öffnet .iges- und .igs-Dateien. Einzelne Flächen bleiben Flächen: Die App fügt sie nicht zu einem Volumenkörper zusammen.</li>
+<li><b>Eine fehlerhafte Fläche blockiert die anderen nicht mehr.</b> Bei Netzformaten fehlte bisher das ganze Teil. Jetzt exportiert die App die einzelnen Flächen, die sie konvertieren kann, und gibt an, wie viele fehlen und warum.</li>
+<li><b>STEP in Zoll.</b> Einige gültige Teile galten als nicht konvertierbar. Behoben.</li>
+<li><b>3MF aus PrusaSlicer.</b> Ein Hinweis zeigt, ob negative Volumen, Modifikatoren oder Stützen enthalten sind: In der App sind sie massiv.</li>
+<li><b>Speichergrenze.</b> Die Konvertierung nutzt höchstens die Hälfte des Arbeitsspeichers, oder 2 GB, wenn die Hälfte weniger ist. Eine beschädigte Datei kann ihn nicht mehr ganz füllen.</li>
+</ul></section>
+
+<section id="0.5.1"><details><summary><h2>0.5.1 Beta</h2><span>28. Dezember 2026</span></summary>
 <ul>
 <li><b>Sieben Exportformate.</b> Zu STEP und 3DS kommen IGES, STL, 3MF, OBJ und glTF hinzu. Das Format wählen Sie unten in einem Menü.</li>
 <li><b>STEP und Netze öffnen.</b> Neben DWG öffnet die App STEP (.step und .stp), STL, OBJ, 3DS und 3MF. Jede Datei darf bis zu 500 MB groß sein, Netze dürfen bis zu 2 Millionen Dreiecke haben.</li>
@@ -42,7 +52,7 @@ details.lingua{position:relative;border:0;font-size:15px;width:max-content}detai
 <li><b>Alle Tabs auf einmal.</b> Wenn mindestens zwei Zeichnungen geöffnet sind, klicken Sie auf den Pfeil neben „Exportieren“ und wählen „Alle Tabs exportieren“. Am Ende steht in einer Übersicht, was gespeichert wurde.</li>
 <li><b>Öffnen mit.</b> Klicken Sie im Explorer mit der rechten Maustaste auf eine Datei und wählen Sie „Öffnen mit“, CAD Drop Converter. Ist die App schon geöffnet, wird die Datei zu einem Tab. Ihr Standardprogramm bleibt unverändert.</li>
 <li><b>Symbole oben.</b> Nach einem Wechsel des Designs konnten sie die alten Farben behalten. Behoben.</li>
-</ul></section>
+</ul></details></section>
 
 <section id="0.4.1"><details><summary><h2>0.4.1 Beta</h2><span>27. Dezember 2026</span></summary>
 <ul>
