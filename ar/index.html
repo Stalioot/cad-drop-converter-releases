@@ -1,9 +1,9 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl" data-tema="scuro"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>CAD Drop Converter: من DWG إلى STEP و3DS</title>
-<meta name="description" content="تطبيق مجاني لنظام Windows يحوّل ملفات DWG إلى STEP و3DS: مجسمات وأسطح ومناطق وشبكات. إصدار تجريبي.">
+<title>CAD Drop Converter: يحوّل ملفات DWG وSTEP والشبكات</title>
+<meta name="description" content="تطبيق مجاني لنظام Windows يفتح ملفات DWG وSTEP وSTL وOBJ و3DS و3MF ويحوّلها إلى STEP وIGES وSTL و3MF و3DS وOBJ وglTF. إصدار تجريبي.">
 <meta property="og:title" content="CAD Drop Converter">
-<meta property="og:description" content="يحوّل ملفات DWG إلى STEP و3DS. إصدار تجريبي لنظام Windows.">
+<meta property="og:description" content="يحوّل ملفات DWG وSTEP والشبكات إلى سبعة تنسيقات. إصدار تجريبي لنظام Windows.">
 <meta property="og:image" content="https://stalioot.github.io/cad-drop-converter-releases/finestra.png">
 <link rel="alternate" hreflang="it" href="https://stalioot.github.io/cad-drop-converter-releases/">
 <link rel="alternate" hreflang="en" href="https://stalioot.github.io/cad-drop-converter-releases/en/">
@@ -71,27 +71,34 @@ details.lingua{position:relative;border:0;font-size:15px;width:max-content}detai
 </style></head><body><div class="alto"><details class="lingua"><summary aria-label="Language: العربية"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-5 5-5 13 0 18M12 3c5 5 5 13 0 18"/></svg>العربية<svg class="giu" aria-hidden="true" width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m2 4 4 4 4-4"/></svg></summary><nav aria-label="Language"><a href="../" lang="it" hreflang="it">Italiano</a><a href="../en/" lang="en" hreflang="en">English</a><a href="../de/" lang="de" hreflang="de">Deutsch</a><a href="../es/" lang="es" hreflang="es">Español</a><a href="../fr/" lang="fr" hreflang="fr">Français</a><a href="../pt/" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a><a href="../zh_CN/" lang="zh-CN" hreflang="zh-CN">简体中文</a><a href="../ja/" lang="ja" hreflang="ja">日本語</a><b lang="ar" aria-current="page">العربية</b></nav></details><button type="button" class="tema" hidden>المظهر الفاتح</button></div><main>
 <header class="testa"><img src="../icona.svg" alt="" width="88" height="88">
 <h1>CAD Drop Converter</h1>
-<p>افتح ملف DWG واختر القطع واحفظها بتنسيق STEP أو 3DS. لا تحتاج إلى برامج أخرى.</p>
-<a class="scarica" href="https://github.com/Stalioot/cad-drop-converter-releases/releases/download/v0.4.1-beta/CAD-Drop-Converter-0.4.1-beta-installer.exe"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11m-5-5 5 5 5-5M5 20h14"/></svg>تنزيل الإصدار التجريبي</a>
-<p class="sotto">الإصدار <bdi dir="ltr">0.4.1 beta</bdi> · <bdi dir="ltr">79 MB</bdi> · <bdi dir="ltr">Windows 10</bdi> أو 11 بإصدار 64 بت · مجاني</p>
+<p>افتح ملف DWG أو STEP أو ملف شبكة، واختر القطع واحفظها بأحد سبعة تنسيقات. لا تحتاج إلى برامج أخرى.</p>
+<a class="scarica" href="https://github.com/Stalioot/cad-drop-converter-releases/releases/download/v0.5.1-beta/CAD-Drop-Converter-0.5.1-beta-installer.exe"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11m-5-5 5 5 5-5M5 20h14"/></svg>تنزيل الإصدار التجريبي</a>
+<p class="sotto">الإصدار <bdi dir="ltr">0.5.1 beta</bdi> · <bdi dir="ltr">80 MB</bdi> · <bdi dir="ltr">Windows 10</bdi> أو 11 بإصدار 64 بت · مجاني</p>
 <nav class="sotto" aria-label="الأدلة"><a href="#esempi">أمثلة</a><a href="#installazione">كيفية التثبيت</a><a href="#aggiornare">كيفية التحديث</a><a href="novita.html">ما الجديد</a><a href="guida.html">دليل التجربة</a><a href="#disinstallare">كيفية إزالة التثبيت</a></nav></header>
 
 <div class="grande"><div class="clip" data-clip="uso"><div class="schermo" style="aspect-ratio:1560/1020"><img class="s" src="../immagini/uso-scuro.webp" width="1560" height="1020" alt="نافذة التطبيق وفيها حامل: قائمة القطع والنموذج ثلاثي الأبعاد في الوسط، والتنسيق والتصدير في الأسفل"><img class="c" src="../immagini/uso-chiaro.webp" width="1560" height="1020" alt="نافذة التطبيق وفيها حامل: قائمة القطع والنموذج ثلاثي الأبعاد في الوسط، والتنسيق والتصدير في الأسفل" loading=lazy></div><div class="comandi" hidden><button type="button" class="pieno">ملء الشاشة</button></div></div>
-<p class="didascalia">أفلت ملف DWG في النافذة، وأدر النموذج، ثم صدّره إلى STEP. يعرض التسجيل الإصدار 0.4.1 بالسرعة العادية؛ أُضيف المؤشر لاحقًا، وحُذفت خطوة اختيار مكان الحفظ. تستغرق الرسومات الأكثر تعقيدًا وقتًا أطول.</p></div>
+<p class="didascalia">أفلت الملف في النافذة، وأدر النموذج، واختر STEP من قائمة التنسيقات، ثم صدّره. يعرض التسجيل الإصدار 0.5.1 بالسرعة العادية؛ أُضيف المؤشر لاحقًا، وحُذفت خطوة اختيار مكان الحفظ. تستغرق الرسومات الأكثر تعقيدًا وقتًا أطول.</p></div>
 
 <div class="fianco volta"><div class="testo"><h2 class="capo">أبقِ عدة رسومات مفتوحة</h2>
-<p>يُفتح كل ملف DWG في علامة تبويب لها قطعها وخياراتها. إذا أغلقت واحدة بالخطأ، يعيد <b>تراجع</b> فتحها.</p>
-<p>تعرض الصفحة الرئيسية آخر الملفات التي فتحتها: انقر الصورة المصغرة ليُفتح الرسم من جديد. يحذف <b>مسح</b> القائمة.</p></div>
+<p>يُفتح كل ملف في علامة تبويب لها قطعها وخياراتها. إذا أغلقت واحدة بالخطأ، يعيد <b>تراجع</b> فتحها.</p>
+<p>تعرض الصفحة الرئيسية آخر الملفات التي فتحتها: انقر الصورة المصغرة ليُفتح الرسم من جديد. يحذف <b>مسح</b> القائمة.</p>
+<p>عند فتح رسمين على الأقل، اضغط السهم بجانب <b>تصدير</b> واختر <b>تصدير كل علامات التبويب</b>. في النهاية يذكر ملخص ما حُفظ.</p>
+<p>في مستكشف الملفات انقر ملفًا بزر الفأرة الأيمن واختر <b>فتح باستخدام</b> ثم <b>CAD Drop Converter</b>: يُفتح في علامة تبويب. لا يتغير برنامجك الافتراضي.</p></div>
 <div class="clip" data-clip="schede"><div class="schermo" style="aspect-ratio:1350/930"><img class="s" src="../immagini/schede-scuro.webp" width="1350" height="930" alt="رسمان مفتوحان في علامتي تبويب، وأسماء الملفات في الأعلى" loading=lazy><img class="c" src="../immagini/schede-chiaro.webp" width="1350" height="930" alt="رسمان مفتوحان في علامتي تبويب، وأسماء الملفات في الأعلى" loading=lazy></div><div class="comandi" hidden><button type="button" class="pieno">ملء الشاشة</button></div></div></div>
 
 <div class="fianco"><div class="testo"><h2 class="capo">صدّر القطع التي تحتاج إليها فقط</h2>
-<p>انقر قطعة ثم اضغط <b>حذف</b>: تخرج من العرض ومن الملف. أمامك بضع ثوانٍ لتضغط <b>تراجع</b>. لا يتغير ملف DWG.</p>
+<p>انقر قطعة ثم اضغط <b>حذف</b>: تخرج من العرض ومن الملف. أمامك بضع ثوانٍ لتضغط <b>تراجع</b>. لا يتغير الملف الأصلي.</p>
 <p>يخفي <b>عزل</b> القطع الأخرى لتعاين القطعة عن قرب. تبقى كلها في الملف. ويعيد <b>إظهار الكل</b> عرضها.</p></div>
 <div class="clip" data-clip="pezzi"><div class="schermo" style="aspect-ratio:1350/930"><img class="s" src="../immagini/pezzi-scuro.webp" width="1350" height="930" alt="رسم فيه قطع كثيرة: القطعة المحددة مميّزة، وتحتها أمرا «حذف» و«عزل»" loading=lazy><img class="c" src="../immagini/pezzi-chiaro.webp" width="1350" height="930" alt="رسم فيه قطع كثيرة: القطعة المحددة مميّزة، وتحتها أمرا «حذف» و«عزل»" loading=lazy></div><div class="comandi" hidden><button type="button" class="pieno">ملء الشاشة</button></div></div></div>
 
+<div class="fianco volta"><div class="testo"><h2 class="capo">اختر من بين سبعة تنسيقات</h2>
+<p>تنسيقا STEP وIGES بأسطح دقيقة، لبرامج CAD والتصنيع. التنسيقات الأخرى شبكات من مثلثات: STL و3MF للطباعة ثلاثية الأبعاد، و3DS وOBJ للتصيير، وglTF للويب.</p>
+<p>تظهر ألوان القطع والأوجه في العرض ثلاثي الأبعاد وتبقى في الملفات المصدَّرة. لا يحتوي STL على ألوان. ألوان OBJ في ملف <bdi dir="ltr">.mtl</bdi>، فاحتفظ به بجانبه.</p></div>
+<div class="foto"><img class="s" src="../immagini/formati-ar-scuro.webp" width="1350" height="1020" alt="قائمة التنسيقات مفتوحة: STEP وIGES ضمن الأسطح الدقيقة، وSTL و3MF و3DS وOBJ وglTF ضمن الشبكات. في العرض قطع بألوان كثيرة" loading=lazy><img class="c" src="../immagini/formati-ar-chiaro.webp" width="1350" height="1020" alt="قائمة التنسيقات مفتوحة: STEP وIGES ضمن الأسطح الدقيقة، وSTL و3MF و3DS وOBJ وglTF ضمن الشبكات. في العرض قطع بألوان كثيرة" loading=lazy></div></div>
+
 <div class="griglia">
-<section><h2>STEP</h2><p>أسطح دقيقة لبرامج CAD والتصنيع. إذا كانت التدويرات (fillet) أو أسطح sweep أو loft في ملف DWG تقريبية، يعرض التطبيق مقدار الانحراف.</p></section>
-<section><h2>3DS</h2><p>مثلثات للتصيير. تختار أقصى انحراف عن السطح الحقيقي، بدءًا من <bdi dir="ltr">0.1 mm</bdi>.</p></section>
+<section><h2>STEP وIGES</h2><p>استخدم IGES إن كان برنامجك لا يفتح STEP. إذا كانت التدويرات أو عمليات sweep أو loft في ملف DWG تقريبية، يعرض التطبيق الانحراف.</p></section>
+<section><h2>تنسيقات الشبكات</h2><p>تختار أنت أقصى انحراف للمثلثات عن السطح الحقيقي، بدءًا من <bdi dir="ltr">0.1 mm</bdi>.</p></section>
 <section><h2>ملفات مُتحقَّق منها</h2><p>يعيد التطبيق قراءة كل ملف قبل حفظه. إذا تعذّر تحويل قطعة، يذكر أي قطعة هي والسبب.</p></section>
 </div>
 
@@ -102,21 +109,21 @@ details.lingua{position:relative;border:0;font-size:15px;width:max-content}detai
 <p>يحتوي ملف DWG على مجسم واحد أبعاده <bdi dir="ltr">120 × 46.5 × 60 mm</bdi>.</p>
 <div class="confronto">
 <figure><img src="../immagini/staffa-step.webp" width="960" height="720" loading="lazy" alt="الحامل في ملف STEP: أوجه كاملة وثقوب دائرية"><figcaption><b>STEP</b> · <bdi dir="ltr">137 kB</bdi><br>34 وجهًا. تبقى الثقوب والزوايا المدوّرة أسطوانات يمكن قياسها في برنامج CAD.</figcaption></figure>
-<figure><img src="../immagini/staffa-3ds.webp" width="960" height="720" loading="lazy" alt="الحامل نفسه في ملف 3DS، مقسّمًا إلى مثلثات"><figcaption><b>3DS</b> · <bdi dir="ltr">13 kB</bdi><br>952 مثلثًا. تتحول الثقوب إلى مضلعات كثيرة الأضلاع.</figcaption></figure>
+<figure><img src="../immagini/staffa-3ds.webp" width="960" height="720" loading="lazy" alt="الحامل نفسه في ملف 3DS، مقسّمًا إلى مثلثات"><figcaption><b>3DS</b> · <bdi dir="ltr">15 kB</bdi><br>952 مثلثًا. تتحول الثقوب إلى مضلعات كثيرة الأضلاع.</figcaption></figure>
 </div></section>
 
 <section><h3>حلقة أنبوبية</h3>
 <p>يحتوي ملف DWG على خمس قطع صُدّرت منها واحدة أبعادها <bdi dir="ltr">22 × 14 × 2 mm</bdi>. الفرق أوضح هنا لأن كل شيء فيها منحنٍ.</p>
 <div class="confronto">
 <figure><img src="../immagini/anello-step.webp" width="960" height="720" loading="lazy" alt="الحلقة في ملف STEP: ثمانية أوجه ملساء"><figcaption><b>STEP</b> · <bdi dir="ltr">22 kB</bdi><br>8 أوجه منحنية. الحجم <bdi dir="ltr">184.88 mm³</bdi>.</figcaption></figure>
-<figure><img src="../immagini/anello-3ds.webp" width="960" height="720" loading="lazy" alt="الحلقة نفسها في ملف 3DS، تغطيها شبكة كثيفة من المثلثات"><figcaption><b>3DS</b> · <bdi dir="ltr">40 kB</bdi><br>2,880 مثلثًا بانحراف أقصاه <bdi dir="ltr">0.1 mm</bdi>. الحجم <bdi dir="ltr">183.65 mm³</bdi>.</figcaption></figure>
+<figure><img src="../immagini/anello-3ds.webp" width="960" height="720" loading="lazy" alt="الحلقة نفسها في ملف 3DS، تغطيها شبكة كثيفة من المثلثات"><figcaption><b>3DS</b> · <bdi dir="ltr">46 kB</bdi><br>2,880 مثلثًا بانحراف أقصاه <bdi dir="ltr">0.1 mm</bdi>. الحجم <bdi dir="ltr">183.65 mm³</bdi>.</figcaption></figure>
 </div>
 <p style="margin-top:16px">مع انحراف قدره <bdi dir="ltr">0.01 mm</bdi> يصبح عدد المثلثات 6,120: يقترب الشكل من الأصل ويكبر الملف.</p></section>
 
 <section><h3>مجسمات وشبكات في الرسم نفسه</h3>
-<p>يحتوي ملف DWG على 41 قطعة، منها 16 من الشبكات والأوجه ثلاثية الأبعاد. لا يتسع لها تنسيق STEP: يخبرك التطبيق بذلك، ومع <b>استخدام 3DS</b> تظهر بالأزرق الفاتح.</p>
+<p>يحتوي ملف DWG على 41 قطعة، منها 16 من الشبكات والأوجه ثلاثية الأبعاد. لا يتسع لها تنسيقا STEP وIGES: يخبرك التطبيق بذلك، ومع <b>استخدام 3DS</b> تظهر في العرض وفي القائمة.</p>
 <p>عند فتح الرسم تبقى أربع قطع تقريبية مستبعدة إلى أن تحددها. من القطع الأخرى تدخل 21 في STEP و37 في 3DS.</p>
-<div class="clip" data-clip="mesh"><div class="schermo" style="aspect-ratio:1350/930"><img class="s" src="../immagini/mesh-scuro.webp" width="1350" height="930" alt="الرسم نفسه بتنسيق 3DS: الشبكات بالأزرق الفاتح، والمجسمات والأسطح بالرمادي" loading=lazy><img class="c" src="../immagini/mesh-chiaro.webp" width="1350" height="930" alt="الرسم نفسه بتنسيق 3DS: الشبكات بالأزرق الفاتح، والمجسمات والأسطح بالرمادي" loading=lazy></div><div class="comandi" hidden><button type="button" class="pieno">ملء الشاشة</button></div></div></section></div>
+<div class="clip" data-clip="mesh"><div class="schermo" style="aspect-ratio:1350/930"><img class="s" src="../immagini/mesh-scuro.webp" width="1350" height="930" alt="الرسم نفسه بتنسيق 3DS: تظهر الشبكات أيضًا في العرض وفي القائمة" loading=lazy><img class="c" src="../immagini/mesh-chiaro.webp" width="1350" height="930" alt="الرسم نفسه بتنسيق 3DS: تظهر الشبكات أيضًا في العرض وفي القائمة" loading=lazy></div><div class="comandi" hidden><button type="button" class="pieno">ملء الشاشة</button></div></div></section></div>
 
 <div class="fianco volta" style="margin-top:56px"><div class="testo"><h2 class="capo">تعرف مسبقًا إذا تعذّر تحويل قطعة</h2>
 <p>في هذا الرسم سطح يحتوي على منحنى لولبي لا يدعمه التطبيق بعد. تضع القائمة عليه عبارة <b>غير قابلة للتحويل</b> وتذكر السبب. وتُصدَّر القطع العشر الأخرى.</p></div>
@@ -128,8 +135,9 @@ details.lingua{position:relative;border:0;font-size:15px;width:max-content}detai
 <div class="stretto">
 <section><h2>قبل أن تجرّبه</h2>
 <ul>
-<li>يفتح <b>ملفات DWG بتنسيقات 2004 و2007 و2010 و2013 و2018</b>، التي يستخدمها AutoCAD 2004 وما بعده.</li>
-<li>يصدّر <b>المجسمات والأسطح والمناطق ثلاثية الأبعاد</b> إلى STEP و3DS، و<b>الشبكات والأوجه ثلاثية الأبعاد</b> إلى 3DS فقط. لا تدخل الخطوط والنصوص والعناصر ذات السماكة.</li>
+<li>يفتح <b>ملفات DWG بتنسيقات 2004 و2007 و2010 و2013 و2018</b>، التي يستخدمها AutoCAD 2004 وما بعده، وملفات <b>STEP (<bdi dir="ltr">.step</bdi> و<bdi dir="ltr">.stp</bdi>) وSTL وOBJ و3DS و3MF</b>.</li>
+<li>الحد الأقصى لملفات STEP وSTL وOBJ و3DS و3MF هو <bdi dir="ltr">500 MB</bdi>، وللشبكات مليونا مثلث.</li>
+<li>يصدّر <b>المجسمات والأسطح والمناطق ثلاثية الأبعاد</b> إلى التنسيقات السبعة كلها، و<b>الشبكات والأوجه ثلاثية الأبعاد</b> إلى STL و3MF و3DS وOBJ وglTF فقط. لا تدخل الخطوط والنصوص والعناصر ذات السماكة.</li>
 <li>تبقى رسوماتك على جهازك. لا يتصل التطبيق بالإنترنت إلا للبحث عن إصدار جديد، ولتنزيله عندما تضغط <b>تحديث</b>.</li>
 </ul>
 <p class="nota">هذا إصدار تجريبي. لا تستخدم الملفات في الوقت الحالي لتصنيع قطع حقيقية.</p></section>
@@ -141,7 +149,7 @@ details.lingua{position:relative;border:0;font-size:15px;width:max-content}detai
 <li>اتبع الخطوات. لا تحتاج إلى كلمة مرور المسؤول.</li>
 </ol>
 <p>لا توقف برنامج مكافحة الفيروسات ولا حماية Windows. إذا حُظر الملف، فتوقف وأخبرنا.</p>
-<details><summary>تحقق من أن الملف هو الأصلي</summary><p>في PowerShell يجب أن يعطي الأمر <code>Get-FileHash</code> على الملف الذي نزّلته رمز SHA-256 التالي:<br><code>45c8a571c0f28469ba949d2c2b36fd5c5f14f6137153679da6292ae70700c00c</code></p></details></section>
+<details><summary>تحقق من أن الملف هو الأصلي</summary><p>في PowerShell يجب أن يعطي الأمر <code>Get-FileHash</code> على الملف الذي نزّلته رمز SHA-256 التالي:<br><code>9aeb6dc8baa670991e2fd9ae2b156e24ff62a26edd6868ee6aa5933007c852ce</code></p></details></section>
 
 <section id="aggiornare"><h2>التحديثات</h2>
 <p>عند وجود إصدار جديد يخبرك التطبيق في الأعلى. اضغط <b>تحديث</b>: ينزّله التطبيق ويثبّته ثم يُفتح من جديد. تبقى السجلات والإعدادات. للبحث الآن اختر <b>حول CAD Drop Converter</b> من قائمة <b>الترس</b> واضغط <b>البحث عن تحديثات</b>.</p>
@@ -165,7 +173,7 @@ details.lingua{position:relative;border:0;font-size:15px;width:max-content}detai
 <li>السجلات التي حفظتها: يبدأ اسمها بالعبارة <b>cad-drop-converter-log</b>؛</li>
 <li>المجلد المستخرج من ملف zip، إذا كنت قد جرّبت إصدارًا سابقًا.</li>
 </ul>
-<p class="nota">تبقى ملفات STEP و3DS التي صدّرتها وملفات DWG في أماكنها. احذفها فقط إذا لم تعد تحتاج إليها.</p></section>
+<p class="nota">تبقى الملفات التي صدّرتها ورسوماتك في مكانها. لا تحذفها إلا إذا لم تعد بحاجة إليها.</p></section>
 
 </div>
 <footer><p>سيصدر الإصدار النهائي برخصة AGPL-3.0. رخص المكتبات المستخدمة موجودة في مجلد <b>Licenze</b> داخل التطبيق المثبَّت.<br>AutoCAD وDWG علامتان تجاريتان لشركة Autodesk، ولا صلة لها بهذا التطبيق.</p></footer>

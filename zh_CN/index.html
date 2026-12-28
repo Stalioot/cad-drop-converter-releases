@@ -1,9 +1,9 @@
 <!DOCTYPE html>
 <html lang="zh-CN" data-tema="scuro"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>CAD Drop Converter：从 DWG 到 STEP 和 3DS</title>
-<meta name="description" content="免费的 Windows 应用，将 DWG 文件转换为 STEP 和 3DS：支持实体、曲面、面域和网格。测试版。">
+<title>CAD Drop Converter：转换 DWG、STEP 和网格</title>
+<meta name="description" content="免费的 Windows 应用，可打开 DWG、STEP、STL、OBJ、3DS 和 3MF 文件，并转换为 STEP、IGES、STL、3MF、3DS、OBJ 和 glTF。测试版。">
 <meta property="og:title" content="CAD Drop Converter">
-<meta property="og:description" content="将 DWG 文件转换为 STEP 和 3DS。Windows 测试版。">
+<meta property="og:description" content="将 DWG、STEP 和网格转换为七种格式。Windows 测试版。">
 <meta property="og:image" content="https://stalioot.github.io/cad-drop-converter-releases/finestra.png">
 <link rel="alternate" hreflang="it" href="https://stalioot.github.io/cad-drop-converter-releases/">
 <link rel="alternate" hreflang="en" href="https://stalioot.github.io/cad-drop-converter-releases/en/">
@@ -71,27 +71,34 @@ details.lingua{position:relative;border:0;font-size:15px;width:max-content}detai
 </style></head><body><div class="alto"><details class="lingua"><summary aria-label="Language: 简体中文"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-5 5-5 13 0 18M12 3c5 5 5 13 0 18"/></svg>简体中文<svg class="giu" aria-hidden="true" width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m2 4 4 4 4-4"/></svg></summary><nav aria-label="Language"><a href="../" lang="it" hreflang="it">Italiano</a><a href="../en/" lang="en" hreflang="en">English</a><a href="../de/" lang="de" hreflang="de">Deutsch</a><a href="../es/" lang="es" hreflang="es">Español</a><a href="../fr/" lang="fr" hreflang="fr">Français</a><a href="../pt/" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a><b lang="zh-CN" aria-current="page">简体中文</b><a href="../ja/" lang="ja" hreflang="ja">日本語</a><a href="../ar/" lang="ar" hreflang="ar">العربية</a></nav></details><button type="button" class="tema" hidden>浅色主题</button></div><main>
 <header class="testa"><img src="../icona.svg" alt="" width="88" height="88">
 <h1>CAD Drop Converter</h1>
-<p>打开 DWG，选择零件，保存为 STEP 或 3DS。无需其他程序。</p>
-<a class="scarica" href="https://github.com/Stalioot/cad-drop-converter-releases/releases/download/v0.4.1-beta/CAD-Drop-Converter-0.4.1-beta-installer.exe"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11m-5-5 5 5 5-5M5 20h14"/></svg>下载测试版</a>
-<p class="sotto">0.4.1 测试版 · 79 MB · 64 位 Windows 10 或 11 · 免费</p>
+<p>打开 DWG、STEP 或网格文件，选择零件，保存为七种格式之一。无需其他程序。</p>
+<a class="scarica" href="https://github.com/Stalioot/cad-drop-converter-releases/releases/download/v0.5.1-beta/CAD-Drop-Converter-0.5.1-beta-installer.exe"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11m-5-5 5 5 5-5M5 20h14"/></svg>下载测试版</a>
+<p class="sotto">0.5.1 测试版 · 80 MB · 64 位 Windows 10 或 11 · 免费</p>
 <nav class="sotto" aria-label="指南"><a href="#esempi">示例</a><a href="#installazione">如何安装</a><a href="#aggiornare">如何更新</a><a href="novita.html">新增功能</a><a href="guida.html">测试指南</a><a href="#disinstallare">如何卸载</a></nav></header>
 
 <div class="grande"><div class="clip" data-clip="uso"><div class="schermo" style="aspect-ratio:1560/1020"><img class="s" src="../immagini/uso-scuro.webp" width="1560" height="1020" alt="应用窗口中的一个支架：左侧为零件列表，中间为三维模型，底部为格式和导出"><img class="c" src="../immagini/uso-chiaro.webp" width="1560" height="1020" alt="应用窗口中的一个支架：左侧为零件列表，中间为三维模型，底部为格式和导出" loading=lazy></div><div class="comandi" hidden><button type="button" class="pieno">全屏</button></div></div>
-<p class="didascalia">将 DWG 拖放到窗口中，旋转模型，然后导出为 STEP。视频以正常速度展示 0.4.1 版应用；鼠标指针是后加的，并省略了选择保存位置的步骤。更复杂的图形需要更长时间。</p></div>
+<p class="didascalia">将文件拖放到窗口中，旋转模型，在格式菜单中选择 STEP，然后导出。视频以正常速度展示 0.5.1 版应用；鼠标指针是后加的，并省略了选择保存位置的步骤。更复杂的图形需要更长时间。</p></div>
 
 <div class="fianco volta"><div class="testo"><h2 class="capo">同时打开多个图形</h2>
-<p>每个 DWG 在单独的标签页中打开，保留各自的零件和选项。如果不小心关闭了标签页，按<b>撤消</b>即可恢复。</p>
-<p>主页显示最近打开的文件：单击缩略图即可重新打开图形。<b>清除</b>会删除列表。</p></div>
+<p>每个文件在单独的标签页中打开，保留各自的零件和选项。如果不小心关闭了标签页，按<b>撤消</b>即可恢复。</p>
+<p>主页显示最近打开的文件：单击缩略图即可重新打开图形。<b>清除</b>会删除列表。</p>
+<p>打开至少两个图形时，按<b>导出</b>旁边的箭头，然后选择<b>导出所有标签页</b>。完成后，摘要会说明保存了哪些文件。</p>
+<p>在文件资源管理器中右键单击文件，然后选择<b>打开方式</b>、<b>CAD Drop Converter</b>：文件会在标签页中打开。您的默认程序不会改变。</p></div>
 <div class="clip" data-clip="schede"><div class="schermo" style="aspect-ratio:1350/930"><img class="s" src="../immagini/schede-scuro.webp" width="1350" height="930" alt="两个标签页中打开了两个图形，顶部显示文件名" loading=lazy><img class="c" src="../immagini/schede-chiaro.webp" width="1350" height="930" alt="两个标签页中打开了两个图形，顶部显示文件名" loading=lazy></div><div class="comandi" hidden><button type="button" class="pieno">全屏</button></div></div></div>
 
 <div class="fianco"><div class="testo"><h2 class="capo">只导出需要的零件</h2>
-<p>单击一个零件，然后按<b>删除</b>：它会从视图和文件中移除。您有几秒钟时间可按<b>撤消</b>。DWG 文件不会更改。</p>
+<p>单击一个零件，然后按<b>删除</b>：它会从视图和文件中移除。您有几秒钟时间可按<b>撤消</b>。原始文件不会更改。</p>
 <p><b>隔离</b>会隐藏其他零件，方便您仔细查看。所有零件仍会写入文件。<b>全部显示</b>可恢复显示。</p></div>
 <div class="clip" data-clip="pezzi"><div class="schermo" style="aspect-ratio:1350/930"><img class="s" src="../immagini/pezzi-scuro.webp" width="1350" height="930" alt="包含许多零件的图形：所选零件高亮显示，下方是“删除”和“隔离”命令" loading=lazy><img class="c" src="../immagini/pezzi-chiaro.webp" width="1350" height="930" alt="包含许多零件的图形：所选零件高亮显示，下方是“删除”和“隔离”命令" loading=lazy></div><div class="comandi" hidden><button type="button" class="pieno">全屏</button></div></div></div>
 
+<div class="fianco volta"><div class="testo"><h2 class="capo">七种格式可选</h2>
+<p>STEP 和 IGES 使用精确曲面，适合 CAD 和加工。其他格式是三角形网格：STL 和 3MF 适合 3D 打印，3DS 和 OBJ 适合渲染，glTF 适合网页。</p>
+<p>零件和面的颜色会显示在三维视图中，并保留在导出的文件里。STL 不含颜色。OBJ 的颜色在 .mtl 文件中，请将它与 OBJ 放在一起。</p></div>
+<div class="foto"><img class="s" src="../immagini/formati-zh_CN-scuro.webp" width="1350" height="1020" alt="打开的格式菜单：STEP 和 IGES 属于精确曲面，STL、3MF、3DS、OBJ 和 glTF 属于网格。视图中有多种颜色的零件" loading=lazy><img class="c" src="../immagini/formati-zh_CN-chiaro.webp" width="1350" height="1020" alt="打开的格式菜单：STEP 和 IGES 属于精确曲面，STL、3MF、3DS、OBJ 和 glTF 属于网格。视图中有多种颜色的零件" loading=lazy></div></div>
+
 <div class="griglia">
-<section><h2>STEP</h2><p>精确曲面，适合 CAD 和加工。如果 DWG 中的圆角、扫掠或放样是近似的，应用会显示偏差。</p></section>
-<section><h2>3DS</h2><p>三角形，适合渲染。您可以选择与真实曲面的最大偏差，默认为 0.1 mm。</p></section>
+<section><h2>STEP 和 IGES</h2><p>如果您的程序打不开 STEP，请使用 IGES。如果 DWG 中的圆角、扫掠或放样是近似的，应用会显示偏差。</p></section>
+<section><h2>网格格式</h2><p>您可以选择三角形与真实曲面的最大偏差，默认为 0.1 mm。</p></section>
 <section><h2>经过检查的文件</h2><p>应用在保存前会重新读取每个文件。如果某个零件无法转换，应用会说明是哪一个以及原因。</p></section>
 </div>
 
@@ -102,21 +109,21 @@ details.lingua{position:relative;border:0;font-size:15px;width:max-content}detai
 <p>DWG 包含一个 120 × 46.5 × 60 mm 的实体。</p>
 <div class="confronto">
 <figure><img src="../immagini/staffa-step.webp" width="960" height="720" loading="lazy" alt="STEP 文件中的支架：完整的面，圆形的孔"><figcaption><b>STEP</b> · 137 kB<br>34 个面。孔和圆角仍是圆柱面，可在 CAD 程序中测量。</figcaption></figure>
-<figure><img src="../immagini/staffa-3ds.webp" width="960" height="720" loading="lazy" alt="3DS 文件中的同一支架，划分为三角形"><figcaption><b>3DS</b> · 13 kB<br>952 个三角形。孔变为多边形。</figcaption></figure>
+<figure><img src="../immagini/staffa-3ds.webp" width="960" height="720" loading="lazy" alt="3DS 文件中的同一支架，划分为三角形"><figcaption><b>3DS</b> · 15 kB<br>952 个三角形。孔变为多边形。</figcaption></figure>
 </div></section>
 
 <section><h3>管状圆环</h3>
 <p>DWG 包含五个零件，导出了其中一个，尺寸为 22 × 14 × 2 mm。由于它全是曲面，差别更容易看出。</p>
 <div class="confronto">
 <figure><img src="../immagini/anello-step.webp" width="960" height="720" loading="lazy" alt="STEP 文件中的圆环：八个光滑的面"><figcaption><b>STEP</b> · 22 kB<br>8 个弯曲的面。体积 184.88 mm³。</figcaption></figure>
-<figure><img src="../immagini/anello-3ds.webp" width="960" height="720" loading="lazy" alt="3DS 文件中的同一圆环，由密集的三角形组成"><figcaption><b>3DS</b> · 40 kB<br>2,880 个三角形，最大偏差 0.1 mm。体积 183.65 mm³。</figcaption></figure>
+<figure><img src="../immagini/anello-3ds.webp" width="960" height="720" loading="lazy" alt="3DS 文件中的同一圆环，由密集的三角形组成"><figcaption><b>3DS</b> · 46 kB<br>2,880 个三角形，最大偏差 0.1 mm。体积 183.65 mm³。</figcaption></figure>
 </div>
 <p style="margin-top:16px">偏差为 0.01 mm 时有 6,120 个三角形：形状更接近原图，文件也更大。</p></section>
 
 <section><h3>同一图形中的实体和网格</h3>
-<p>DWG 包含 41 个零件，其中 16 个是网格和三维面。STEP 无法包含它们：应用会提示您，按<b>使用 3DS</b> 后它们显示为浅蓝色。</p>
+<p>DWG 包含 41 个零件，其中 16 个是网格和三维面。STEP 和 IGES 无法包含它们：应用会提示您，按<b>使用 3DS</b> 后它们会显示在视图和列表中。</p>
 <p>打开图形时，四个近似零件会被排除，直到您勾选它们。其余零件中，21 个写入 STEP，37 个写入 3DS。</p>
-<div class="clip" data-clip="mesh"><div class="schermo" style="aspect-ratio:1350/930"><img class="s" src="../immagini/mesh-scuro.webp" width="1350" height="930" alt="使用 3DS 格式的同一图形：网格为浅蓝色，实体和曲面为灰色" loading=lazy><img class="c" src="../immagini/mesh-chiaro.webp" width="1350" height="930" alt="使用 3DS 格式的同一图形：网格为浅蓝色，实体和曲面为灰色" loading=lazy></div><div class="comandi" hidden><button type="button" class="pieno">全屏</button></div></div></section></div>
+<div class="clip" data-clip="mesh"><div class="schermo" style="aspect-ratio:1350/930"><img class="s" src="../immagini/mesh-scuro.webp" width="1350" height="930" alt="使用 3DS 格式的同一图形：视图和列表中也包含网格" loading=lazy><img class="c" src="../immagini/mesh-chiaro.webp" width="1350" height="930" alt="使用 3DS 格式的同一图形：视图和列表中也包含网格" loading=lazy></div><div class="comandi" hidden><button type="button" class="pieno">全屏</button></div></div></section></div>
 
 <div class="fianco volta" style="margin-top:56px"><div class="testo"><h2 class="capo">无法转换的零件会提前告知</h2>
 <p>此图形中的一个曲面包含应用尚不支持的螺旋线。列表将其标为<b>无法转换</b>，并给出原因。其他十个零件正常导出。</p></div>
@@ -128,8 +135,9 @@ details.lingua{position:relative;border:0;font-size:15px;width:max-content}detai
 <div class="stretto">
 <section><h2>试用之前</h2>
 <ul>
-<li>可打开 <b>2004、2007、2010、2013 和 2018 格式的 DWG 文件</b>，它们由 AutoCAD 2004 及更高版本使用。</li>
-<li>可将<b>三维实体、曲面和面域</b>导出为 STEP 和 3DS，<b>网格和三维面</b>只能导出为 3DS。直线、文字和带厚度的对象不包括在内。</li>
+<li>可打开 <b>2004、2007、2010、2013 和 2018 格式的 DWG 文件</b>（由 AutoCAD 2004 及更高版本使用），以及 <b>STEP（.step 和 .stp）、STL、OBJ、3DS 和 3MF</b> 文件。</li>
+<li>STEP、STL、OBJ、3DS 和 3MF 文件最大为 500 MB，网格最多包含 200 万个三角形。</li>
+<li>可将<b>三维实体、曲面和面域</b>导出为全部七种格式，<b>网格和三维面</b>只能导出为 STL、3MF、3DS、OBJ 和 glTF。直线、文字和带厚度的对象不包括在内。</li>
 <li>您的图形保存在您的电脑上。应用仅在检查新版本时，以及在您按<b>更新</b>后下载新版本时连接互联网。</li>
 </ul>
 <p class="nota">这是测试版本。目前请勿使用这些文件制造实际零件。</p></section>
@@ -141,7 +149,7 @@ details.lingua{position:relative;border:0;font-size:15px;width:max-content}detai
 <li>按照步骤操作。不需要管理员密码。</li>
 </ol>
 <p>请勿关闭杀毒软件或 Windows 保护。如果文件被阻止，请停止操作并告诉我们。</p>
-<details><summary>检查文件是否为原始文件</summary><p>在 PowerShell 中对下载的文件运行 <code>Get-FileHash</code>，应得到以下 SHA-256 代码：<br><code>45c8a571c0f28469ba949d2c2b36fd5c5f14f6137153679da6292ae70700c00c</code></p></details></section>
+<details><summary>检查文件是否为原始文件</summary><p>在 PowerShell 中对下载的文件运行 <code>Get-FileHash</code>，应得到以下 SHA-256 代码：<br><code>9aeb6dc8baa670991e2fd9ae2b156e24ff62a26edd6868ee6aa5933007c852ce</code></p></details></section>
 
 <section id="aggiornare"><h2>更新</h2>
 <p>有新版本时，应用会在上方提示。按<b>更新</b>：应用会下载、安装并重新打开。日志和设置会保留。要立即检查，请从<b>齿轮</b>菜单中选择<b>关于 CAD Drop Converter</b>，再按<b>检查更新</b>。</p>
@@ -165,7 +173,7 @@ details.lingua{position:relative;border:0;font-size:15px;width:max-content}detai
 <li>您保存的日志：文件名以 <b>cad-drop-converter-log</b> 开头；</li>
 <li>从 zip 解压的文件夹，如果您试用过早期版本。</li>
 </ul>
-<p class="nota">您导出的 STEP 和 3DS 文件以及 DWG 文件会保留在原处。只有不再需要时才删除它们。</p></section>
+<p class="nota">您导出的文件和图形会保留在原处。只有不再需要时才删除它们。</p></section>
 
 </div>
 <footer><p>最终版本将采用 AGPL-3.0 许可证。所用库的许可证位于已安装应用的 <b>Licenze</b> 文件夹中。<br>AutoCAD 和 DWG 是 Autodesk 的商标，该公司与本应用无关。</p></footer>

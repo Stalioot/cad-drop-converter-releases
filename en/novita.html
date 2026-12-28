@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en" data-tema="scuro"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>What's new · CAD Drop Converter</title>
-<meta name="description" content="What changes in CAD Drop Converter 0.4.1.">
+<meta name="description" content="What changes in each version of CAD Drop Converter.">
 <link rel="icon" href="../icona.svg">
 <script>try{document.documentElement.dataset.tema=localStorage.tema=="chiaro"?"chiaro":"scuro"}catch{}</script>
 <style>
@@ -33,15 +33,25 @@ details.lingua{position:relative;border:0;font-size:15px;width:max-content}detai
 <a href="./">CAD Drop Converter</a>
 <h1>What's new</h1>
 
-<section id="0.4.1"><h2>0.4.1 beta</h2>
-<p class="data">27 December 2026</p>
+<section id="0.5.1"><h2>0.5.1 beta</h2>
+<p class="data">28 December 2026</p>
+<ul>
+<li><b>Seven export formats.</b> IGES, STL, 3MF, OBJ and glTF join STEP and 3DS. You choose the format from a menu at the bottom.</li>
+<li><b>STEP and meshes as input.</b> Besides DWG, the app opens STEP (.step and .stp), STL, OBJ, 3DS and 3MF. Each file can be up to 500 MB, and meshes can have up to 2 million triangles.</li>
+<li><b>Colours.</b> The colours of parts and faces are visible in the 3D view and stay in the exported files. STL has no colours. The OBJ colours are in an .mtl file: keep it next to the OBJ.</li>
+<li><b>All tabs at once.</b> With at least two drawings open, press the arrow next to "Export" and choose "Export all tabs". At the end a summary lists what was saved.</li>
+<li><b>Open with.</b> In File Explorer, right-click a file and choose "Open with", CAD Drop Converter. If the app is already open, the file becomes a tab. Your default program does not change.</li>
+<li><b>Icons at the top.</b> After a theme change they could keep the old colours. Fixed.</li>
+</ul></section>
+
+<section id="0.4.1"><details><summary><h2>0.4.1 beta</h2><span>27 December 2026</span></summary>
 <ul>
 <li><b>Several drawings at once.</b> Each DWG opens in a tab, with its own parts and choices. If you close one by mistake, "Undo" brings it back.</li>
 <li><b>Home page.</b> Drop the DWG here or open a recent file again from its thumbnail. "Clear" deletes the list.</li>
 <li><b>Nine languages.</b> Italian, English, German, Spanish, French, Brazilian Portuguese, Simplified Chinese, Japanese and Arabic. You change the language from the gear, without restarting.</li>
 <li><b>Gear menu.</b> Theme, keyboard shortcuts, "Report a problem", licences and the check for updates are all here.</li>
 <li><b>Sudden closures.</b> Fixed a rare error that could close the app when you changed language or theme.</li>
-</ul></section>
+</ul></details></section>
 <p><a href="../novita.html" lang="en" hreflang="it">Earlier versions (in Italian)</a></p>
 </main>
 <script>

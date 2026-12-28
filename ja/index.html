@@ -1,9 +1,9 @@
 <!DOCTYPE html>
 <html lang="ja" data-tema="scuro"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>CAD Drop Converter：DWG から STEP と 3DS へ</title>
-<meta name="description" content="DWG ファイルを STEP と 3DS に変換する無料の Windows アプリ。ソリッド、サーフェス、リージョン、メッシュに対応。ベータ版。">
+<title>CAD Drop Converter：DWG、STEP、メッシュを変換</title>
+<meta name="description" content="DWG、STEP、STL、OBJ、3DS、3MF のファイルを開き、STEP、IGES、STL、3MF、3DS、OBJ、glTF に変換する無料の Windows アプリ。ベータ版。">
 <meta property="og:title" content="CAD Drop Converter">
-<meta property="og:description" content="DWG ファイルを STEP と 3DS に変換します。Windows 向けベータ版。">
+<meta property="og:description" content="DWG、STEP、メッシュを 7 つの形式に変換します。Windows 向けベータ版。">
 <meta property="og:image" content="https://stalioot.github.io/cad-drop-converter-releases/finestra.png">
 <link rel="alternate" hreflang="it" href="https://stalioot.github.io/cad-drop-converter-releases/">
 <link rel="alternate" hreflang="en" href="https://stalioot.github.io/cad-drop-converter-releases/en/">
@@ -71,27 +71,34 @@ details.lingua{position:relative;border:0;font-size:15px;width:max-content}detai
 </style></head><body><div class="alto"><details class="lingua"><summary aria-label="Language: 日本語"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-5 5-5 13 0 18M12 3c5 5 5 13 0 18"/></svg>日本語<svg class="giu" aria-hidden="true" width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m2 4 4 4 4-4"/></svg></summary><nav aria-label="Language"><a href="../" lang="it" hreflang="it">Italiano</a><a href="../en/" lang="en" hreflang="en">English</a><a href="../de/" lang="de" hreflang="de">Deutsch</a><a href="../es/" lang="es" hreflang="es">Español</a><a href="../fr/" lang="fr" hreflang="fr">Français</a><a href="../pt/" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a><a href="../zh_CN/" lang="zh-CN" hreflang="zh-CN">简体中文</a><b lang="ja" aria-current="page">日本語</b><a href="../ar/" lang="ar" hreflang="ar">العربية</a></nav></details><button type="button" class="tema" hidden>ライトテーマ</button></div><main>
 <header class="testa"><img src="../icona.svg" alt="" width="88" height="88">
 <h1>CAD Drop Converter</h1>
-<p>DWG を開き、パーツを選んで、STEP または 3DS で保存します。ほかのソフトは必要ありません。</p>
-<a class="scarica" href="https://github.com/Stalioot/cad-drop-converter-releases/releases/download/v0.4.1-beta/CAD-Drop-Converter-0.4.1-beta-installer.exe"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11m-5-5 5 5 5-5M5 20h14"/></svg>ベータ版をダウンロード</a>
-<p class="sotto">バージョン 0.4.1 ベータ · 79 MB · 64 ビットの Windows 10 または 11 · 無料</p>
+<p>DWG、STEP、メッシュのファイルを開き、パーツを選んで、7 つの形式のいずれかで保存します。ほかのソフトは必要ありません。</p>
+<a class="scarica" href="https://github.com/Stalioot/cad-drop-converter-releases/releases/download/v0.5.1-beta/CAD-Drop-Converter-0.5.1-beta-installer.exe"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11m-5-5 5 5 5-5M5 20h14"/></svg>ベータ版をダウンロード</a>
+<p class="sotto">バージョン 0.5.1 ベータ · 80 MB · 64 ビットの Windows 10 または 11 · 無料</p>
 <nav class="sotto" aria-label="ガイド"><a href="#esempi">変換例</a><a href="#installazione">インストール方法</a><a href="#aggiornare">更新方法</a><a href="novita.html">新機能</a><a href="guida.html">テスターガイド</a><a href="#disinstallare">アンインストール方法</a></nav></header>
 
 <div class="grande"><div class="clip" data-clip="uso"><div class="schermo" style="aspect-ratio:1560/1020"><img class="s" src="../immagini/uso-scuro.webp" width="1560" height="1020" alt="ブラケットを開いたアプリのウィンドウ：左にパーツの一覧、中央に 3D モデル、下に形式と書き出し"><img class="c" src="../immagini/uso-chiaro.webp" width="1560" height="1020" alt="ブラケットを開いたアプリのウィンドウ：左にパーツの一覧、中央に 3D モデル、下に形式と書き出し" loading=lazy></div><div class="comandi" hidden><button type="button" class="pieno">全画面</button></div></div>
-<p class="didascalia">DWG をウィンドウにドロップし、モデルを回して STEP に書き出します。動画はアプリ 0.4.1 を通常の速度で映したものです。ポインターは後から追加し、保存先を選ぶ手順は省いています。複雑な図面では時間が長くかかります。</p></div>
+<p class="didascalia">ファイルをウィンドウにドロップし、モデルを回し、形式のメニューで STEP を選んで書き出します。動画はアプリ 0.5.1 を通常の速度で映したものです。ポインターは後から追加し、保存先を選ぶ手順は省いています。複雑な図面では時間が長くかかります。</p></div>
 
 <div class="fianco volta"><div class="testo"><h2 class="capo">複数の図面を開いておく</h2>
-<p>DWG はそれぞれのタブで開き、パーツや設定もタブごとに保たれます。誤って閉じたタブは<b>元に戻す</b>で開き直せます。</p>
-<p>ホームには最近開いたファイルが表示されます。サムネイルをクリックすると、その図面をもう一度開けます。<b>消去</b>を押すと一覧が削除されます。</p></div>
+<p>ファイルはそれぞれのタブで開き、パーツや設定もタブごとに保たれます。誤って閉じたタブは<b>元に戻す</b>で開き直せます。</p>
+<p>ホームには最近開いたファイルが表示されます。サムネイルをクリックすると、その図面をもう一度開けます。<b>消去</b>を押すと一覧が削除されます。</p>
+<p>図面を 2 つ以上開いているときは、<b>書き出し</b>の横の矢印を押し、<b>すべてのタブを書き出す</b>を選びます。最後に、保存されたファイルがまとめて表示されます。</p>
+<p>エクスプローラーでファイルを右クリックし、<b>プログラムから開く</b>、<b>CAD Drop Converter</b> の順に選ぶと、タブで開きます。既定のアプリは変わりません。</p></div>
 <div class="clip" data-clip="schede"><div class="schermo" style="aspect-ratio:1350/930"><img class="s" src="../immagini/schede-scuro.webp" width="1350" height="930" alt="2 つのタブで開いた 2 つの図面。上にファイル名が並ぶ" loading=lazy><img class="c" src="../immagini/schede-chiaro.webp" width="1350" height="930" alt="2 つのタブで開いた 2 つの図面。上にファイル名が並ぶ" loading=lazy></div><div class="comandi" hidden><button type="button" class="pieno">全画面</button></div></div></div>
 
 <div class="fianco"><div class="testo"><h2 class="capo">必要なパーツだけを書き出す</h2>
-<p>パーツをクリックして<b>削除</b>を押すと、ビューとファイルから除かれます。数秒の間は<b>元に戻す</b>を押せます。DWG は変更されません。</p>
+<p>パーツをクリックして<b>削除</b>を押すと、ビューとファイルから除かれます。数秒の間は<b>元に戻す</b>を押せます。元のファイルは変更されません。</p>
 <p><b>選択表示</b>はほかのパーツを隠すので、近くで確認できます。すべてファイルには残ります。<b>すべて表示</b>で再び表示します。</p></div>
 <div class="clip" data-clip="pezzi"><div class="schermo" style="aspect-ratio:1350/930"><img class="s" src="../immagini/pezzi-scuro.webp" width="1350" height="930" alt="多くのパーツがある図面：選んだパーツが強調され、下に「削除」と「選択表示」があります" loading=lazy><img class="c" src="../immagini/pezzi-chiaro.webp" width="1350" height="930" alt="多くのパーツがある図面：選んだパーツが強調され、下に「削除」と「選択表示」があります" loading=lazy></div><div class="comandi" hidden><button type="button" class="pieno">全画面</button></div></div></div>
 
+<div class="fianco volta"><div class="testo"><h2 class="capo">7 つの形式から選ぶ</h2>
+<p>STEP と IGES は正確なサーフェスで、CAD と加工向けです。ほかの形式は三角形メッシュです。STL と 3MF は 3D プリント、3DS と OBJ はレンダリング、glTF は Web 向けです。</p>
+<p>パーツと面の色は 3D ビューに表示され、書き出したファイルにも残ります。STL には色がありません。OBJ の色は .mtl ファイルに入っているので、OBJ と同じ場所に置いてください。</p></div>
+<div class="foto"><img class="s" src="../immagini/formati-ja-scuro.webp" width="1350" height="1020" alt="開いた形式のメニュー：正確なサーフェスに STEP と IGES、メッシュに STL、3MF、3DS、OBJ、glTF。ビューにはさまざまな色のパーツがあります" loading=lazy><img class="c" src="../immagini/formati-ja-chiaro.webp" width="1350" height="1020" alt="開いた形式のメニュー：正確なサーフェスに STEP と IGES、メッシュに STL、3MF、3DS、OBJ、glTF。ビューにはさまざまな色のパーツがあります" loading=lazy></div></div>
+
 <div class="griglia">
-<section><h2>STEP</h2><p>正確なサーフェスで、CAD と加工向けです。DWG のフィレット、スイープ、ロフトが近似の場合は、アプリが偏差を表示します。</p></section>
-<section><h2>3DS</h2><p>三角形で、レンダリング向けです。実際のサーフェスとの最大偏差は選べます。初期値は 0.1 mm です。</p></section>
+<section><h2>STEP と IGES</h2><p>お使いのソフトで STEP を開けない場合は IGES を使ってください。DWG のフィレット、スイープ、ロフトが近似の場合は、アプリが偏差を表示します。</p></section>
+<section><h2>メッシュ形式</h2><p>実際のサーフェスと三角形の最大偏差は選べます。初期値は 0.1 mm です。</p></section>
 <section><h2>確認済みのファイル</h2><p>アプリは保存する前にすべてのファイルを読み直します。変換できないパーツがあれば、どれかとその理由を示します。</p></section>
 </div>
 
@@ -102,21 +109,21 @@ details.lingua{position:relative;border:0;font-size:15px;width:max-content}detai
 <p>DWG には 120 × 46.5 × 60 mm のソリッドが 1 つあります。</p>
 <div class="confronto">
 <figure><img src="../immagini/staffa-step.webp" width="960" height="720" loading="lazy" alt="STEP ファイルのブラケット：分割されていない面と丸い穴"><figcaption><b>STEP</b> · 137 kB<br>34 面。穴と丸い角は円柱面のままで、CAD ソフトで測れます。</figcaption></figure>
-<figure><img src="../immagini/staffa-3ds.webp" width="960" height="720" loading="lazy" alt="3DS ファイルの同じブラケット。三角形に分割されています"><figcaption><b>3DS</b> · 13 kB<br>三角形 952 個。穴は辺の多い多角形になります。</figcaption></figure>
+<figure><img src="../immagini/staffa-3ds.webp" width="960" height="720" loading="lazy" alt="3DS ファイルの同じブラケット。三角形に分割されています"><figcaption><b>3DS</b> · 15 kB<br>三角形 952 個。穴は辺の多い多角形になります。</figcaption></figure>
 </div></section>
 
 <section><h3>チューブのリング</h3>
 <p>DWG には 5 つのパーツがあり、22 × 14 × 2 mm の 1 つを書き出しました。全体が曲面なので、違いがよくわかります。</p>
 <div class="confronto">
 <figure><img src="../immagini/anello-step.webp" width="960" height="720" loading="lazy" alt="STEP ファイルのリング：8 つの滑らかな面"><figcaption><b>STEP</b> · 22 kB<br>曲面 8 つ。体積 184.88 mm³。</figcaption></figure>
-<figure><img src="../immagini/anello-3ds.webp" width="960" height="720" loading="lazy" alt="3DS ファイルの同じリング。細かい三角形で覆われています"><figcaption><b>3DS</b> · 40 kB<br>三角形 2,880 個、最大偏差 0.1 mm。体積 183.65 mm³。</figcaption></figure>
+<figure><img src="../immagini/anello-3ds.webp" width="960" height="720" loading="lazy" alt="3DS ファイルの同じリング。細かい三角形で覆われています"><figcaption><b>3DS</b> · 46 kB<br>三角形 2,880 個、最大偏差 0.1 mm。体積 183.65 mm³。</figcaption></figure>
 </div>
 <p style="margin-top:16px">偏差を 0.01 mm にすると三角形は 6,120 個になります。形状は元に近くなり、ファイルは大きくなります。</p></section>
 
 <section><h3>同じ図面のソリッドとメッシュ</h3>
-<p>DWG には 41 のパーツがあり、そのうち 16 はメッシュと 3D 面です。STEP には入れられないため、アプリが知らせます。<b>3DS を使う</b>を押すと水色で表示されます。</p>
+<p>DWG には 41 のパーツがあり、そのうち 16 はメッシュと 3D 面です。STEP と IGES には入れられないため、アプリが知らせます。<b>3DS を使う</b>を押すと、ビューと一覧に表示されます。</p>
 <p>図面を開いたとき、4 つの近似パーツはチェックするまで除外されます。残りのうち 21 が STEP に、37 が 3DS に入ります。</p>
-<div class="clip" data-clip="mesh"><div class="schermo" style="aspect-ratio:1350/930"><img class="s" src="../immagini/mesh-scuro.webp" width="1350" height="930" alt="3DS 形式で表示した同じ図面：メッシュは水色、ソリッドとサーフェスは灰色" loading=lazy><img class="c" src="../immagini/mesh-chiaro.webp" width="1350" height="930" alt="3DS 形式で表示した同じ図面：メッシュは水色、ソリッドとサーフェスは灰色" loading=lazy></div><div class="comandi" hidden><button type="button" class="pieno">全画面</button></div></div></section></div>
+<div class="clip" data-clip="mesh"><div class="schermo" style="aspect-ratio:1350/930"><img class="s" src="../immagini/mesh-scuro.webp" width="1350" height="930" alt="3DS 形式で表示した同じ図面：ビューと一覧にメッシュも表示されています" loading=lazy><img class="c" src="../immagini/mesh-chiaro.webp" width="1350" height="930" alt="3DS 形式で表示した同じ図面：ビューと一覧にメッシュも表示されています" loading=lazy></div><div class="comandi" hidden><button type="button" class="pieno">全画面</button></div></div></section></div>
 
 <div class="fianco volta" style="margin-top:56px"><div class="testo"><h2 class="capo">変換できないパーツは事前にわかる</h2>
 <p>この図面のサーフェスの 1 つには、アプリが未対応のらせんがあります。一覧に<b>変換できません</b>と理由が表示されます。残りの 10 パーツは書き出されます。</p></div>
@@ -128,8 +135,9 @@ details.lingua{position:relative;border:0;font-size:15px;width:max-content}detai
 <div class="stretto">
 <section><h2>試す前に</h2>
 <ul>
-<li>AutoCAD 2004 以降が使う <b>2004、2007、2010、2013、2018 形式の DWG ファイル</b>を開きます。</li>
-<li><b>3D ソリッド、サーフェス、リージョン</b>は STEP と 3DS に、<b>メッシュと 3D 面</b>は 3DS だけに書き出します。線分、文字、厚さのあるオブジェクトは含まれません。</li>
+<li>AutoCAD 2004 以降が使う <b>2004、2007、2010、2013、2018 形式の DWG ファイル</b>と、<b>STEP（.step、.stp）、STL、OBJ、3DS、3MF</b> のファイルを開きます。</li>
+<li>STEP、STL、OBJ、3DS、3MF のファイルは 500 MB、メッシュは三角形 200 万個までです。</li>
+<li><b>3D ソリッド、サーフェス、リージョン</b>は 7 つの形式すべてに、<b>メッシュと 3D 面</b>は STL、3MF、3DS、OBJ、glTF だけに書き出します。線分、文字、厚さのあるオブジェクトは含まれません。</li>
 <li>図面はお使いの PC に残ります。アプリがインターネットに接続するのは、新しいバージョンを確認するときと、<b>更新</b>を押してダウンロードするときだけです。</li>
 </ul>
 <p class="nota">これはテスト版です。今のところ、このファイルを実際の部品の製作には使わないでください。</p></section>
@@ -141,7 +149,7 @@ details.lingua{position:relative;border:0;font-size:15px;width:max-content}detai
 <li>画面の手順に従います。管理者のパスワードは必要ありません。</li>
 </ol>
 <p>ウイルス対策ソフトや Windows の保護機能は無効にしないでください。ファイルがブロックされた場合は、作業を止めてお知らせください。</p>
-<details><summary>ファイルが本物か確認する</summary><p>PowerShell で、ダウンロードしたファイルに <code>Get-FileHash</code> を実行すると、次の SHA-256 コードになるはずです。<br><code>45c8a571c0f28469ba949d2c2b36fd5c5f14f6137153679da6292ae70700c00c</code></p></details></section>
+<details><summary>ファイルが本物か確認する</summary><p>PowerShell で、ダウンロードしたファイルに <code>Get-FileHash</code> を実行すると、次の SHA-256 コードになるはずです。<br><code>9aeb6dc8baa670991e2fd9ae2b156e24ff62a26edd6868ee6aa5933007c852ce</code></p></details></section>
 
 <section id="aggiornare"><h2>更新</h2>
 <p>新しいバージョンがあると、アプリの上に表示されます。<b>更新</b>を押すと、アプリがダウンロードとインストールをして開き直します。ログと設定は残ります。すぐに確認するには、<b>歯車</b>のメニューから <b>CAD Drop Converter について</b>を選び、<b>更新を確認</b>を押します。</p>
@@ -165,7 +173,7 @@ details.lingua{position:relative;border:0;font-size:15px;width:max-content}detai
 <li>保存したログ。名前は <b>cad-drop-converter-log</b> で始まります。</li>
 <li>以前のバージョンを試した場合は、zip から展開したフォルダー。</li>
 </ul>
-<p class="nota">書き出した STEP と 3DS のファイル、DWG ファイルは元の場所に残ります。不要になった場合だけ削除してください。</p></section>
+<p class="nota">書き出したファイルと図面は元の場所に残ります。不要になった場合だけ削除してください。</p></section>
 
 </div>
 <footer><p>最終版のライセンスは AGPL-3.0 になる予定です。使用しているライブラリのライセンスは、インストールしたアプリの <b>Licenze</b> フォルダーにあります。<br>AutoCAD と DWG は Autodesk の商標です。同社はこのアプリと関係ありません。</p></footer>

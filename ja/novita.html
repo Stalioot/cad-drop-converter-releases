@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="ja" data-tema="scuro"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>新機能 · CAD Drop Converter</title>
-<meta name="description" content="CAD Drop Converter 0.4.1 の変更点。">
+<meta name="description" content="CAD Drop Converter の各バージョンの変更点。">
 <link rel="icon" href="../icona.svg">
 <script>try{document.documentElement.dataset.tema=localStorage.tema=="chiaro"?"chiaro":"scuro"}catch{}</script>
 <style>
@@ -33,15 +33,25 @@ details.lingua{position:relative;border:0;font-size:15px;width:max-content}detai
 <a href="./">CAD Drop Converter</a>
 <h1>新機能</h1>
 
-<section id="0.4.1"><h2>0.4.1 ベータ</h2>
-<p class="data">2026年12月27日</p>
+<section id="0.5.1"><h2>0.5.1 ベータ</h2>
+<p class="data">2026年12月28日</p>
+<ul>
+<li><b>7 つの書き出し形式。</b>STEP と 3DS に、IGES、STL、3MF、OBJ、glTF が加わりました。形式は下のメニューで選びます。</li>
+<li><b>STEP とメッシュを開く。</b>DWG のほかに、STEP（.step、.stp）、STL、OBJ、3DS、3MF を開きます。ファイルは 500 MB、メッシュは三角形 200 万個までです。</li>
+<li><b>色。</b>パーツと面の色は 3D ビューに表示され、書き出したファイルにも残ります。STL には色がありません。OBJ の色は .mtl ファイルに入っているので、OBJ と同じ場所に置いてください。</li>
+<li><b>すべてのタブを一度に。</b>図面を 2 つ以上開いているときは、「書き出し」の横の矢印を押し、「すべてのタブを書き出す」を選びます。最後に、保存されたファイルがまとめて表示されます。</li>
+<li><b>プログラムから開く。</b>エクスプローラーでファイルを右クリックし、「プログラムから開く」、CAD Drop Converter の順に選びます。アプリがすでに開いていれば、ファイルはタブになります。既定のアプリは変わりません。</li>
+<li><b>上のアイコン。</b>テーマを変えたあとも、前の色のまま残ることがありました。修正しました。</li>
+</ul></section>
+
+<section id="0.4.1"><details><summary><h2>0.4.1 ベータ</h2><span>2026年12月27日</span></summary>
 <ul>
 <li><b>複数の図面を同時に。</b>DWG はそれぞれのタブで開き、パーツや設定もタブごとに保たれます。誤って閉じたタブは「元に戻す」で開き直せます。</li>
 <li><b>ホーム。</b>ここに DWG をドロップするか、サムネイルから最近使ったファイルをもう一度開きます。「消去」を押すと一覧が削除されます。</li>
 <li><b>9 つの言語。</b>イタリア語、英語、ドイツ語、スペイン語、フランス語、ブラジルポルトガル語、簡体字中国語、日本語、アラビア語。言語は歯車のメニューで切り替えます。再起動は不要です。</li>
 <li><b>歯車のメニュー。</b>テーマ、キーボードショートカット、「問題を報告」、ライセンス、更新の確認はすべてここにあります。</li>
 <li><b>突然の終了。</b>言語やテーマを変えたときに、まれにアプリが終了することがあった不具合を修正しました。</li>
-</ul></section>
+</ul></details></section>
 <p><a href="../novita.html" lang="ja" hreflang="it">以前のバージョン（イタリア語）</a></p>
 </main>
 <script>

@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="zh-CN" data-tema="scuro"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>新增功能 · CAD Drop Converter</title>
-<meta name="description" content="CAD Drop Converter 0.4.1 的变化。">
+<meta name="description" content="CAD Drop Converter 各版本的变化。">
 <link rel="icon" href="../icona.svg">
 <script>try{document.documentElement.dataset.tema=localStorage.tema=="chiaro"?"chiaro":"scuro"}catch{}</script>
 <style>
@@ -33,15 +33,25 @@ details.lingua{position:relative;border:0;font-size:15px;width:max-content}detai
 <a href="./">CAD Drop Converter</a>
 <h1>新增功能</h1>
 
-<section id="0.4.1"><h2>0.4.1 测试版</h2>
-<p class="data">2026年12月27日</p>
+<section id="0.5.1"><h2>0.5.1 测试版</h2>
+<p class="data">2026年12月28日</p>
+<ul>
+<li><b>七种导出格式。</b>除 STEP 和 3DS 外，新增 IGES、STL、3MF、OBJ 和 glTF。在底部的菜单中选择格式。</li>
+<li><b>可打开 STEP 和网格。</b>除 DWG 外，应用还可打开 STEP（.step 和 .stp）、STL、OBJ、3DS 和 3MF。每个文件最大为 500 MB，网格最多包含 200 万个三角形。</li>
+<li><b>颜色。</b>零件和面的颜色会显示在三维视图中，并保留在导出的文件里。STL 不含颜色。OBJ 的颜色在 .mtl 文件中，请将它与 OBJ 放在一起。</li>
+<li><b>一次导出所有标签页。</b>打开至少两个图形时，按“导出”旁边的箭头，然后选择“导出所有标签页”。完成后，摘要会说明保存了哪些文件。</li>
+<li><b>打开方式。</b>在文件资源管理器中右键单击文件，然后选择“打开方式”、CAD Drop Converter。如果应用已打开，文件会成为一个标签页。您的默认程序不会改变。</li>
+<li><b>顶部图标。</b>更改主题后，图标可能仍保留之前的颜色。此问题已修复。</li>
+</ul></section>
+
+<section id="0.4.1"><details><summary><h2>0.4.1 测试版</h2><span>2026年12月27日</span></summary>
 <ul>
 <li><b>同时打开多个图形。</b>每个 DWG 在单独的标签页中打开，保留各自的零件和选项。如果不小心关闭了标签页，按“撤消”即可恢复。</li>
 <li><b>主页。</b>将 DWG 拖放到这里，或单击缩略图重新打开最近的文件。“清除”会删除列表。</li>
 <li><b>九种语言。</b>意大利语、英语、德语、西班牙语、法语、巴西葡萄牙语、简体中文、日语和阿拉伯语。在齿轮菜单中切换语言，无需重新启动。</li>
 <li><b>齿轮菜单。</b>主题、键盘快捷键、“报告问题”、许可证和检查更新都在这里。</li>
 <li><b>意外关闭。</b>修复了一个少见的错误：切换语言或主题时，应用可能会关闭。</li>
-</ul></section>
+</ul></details></section>
 <p><a href="../novita.html" lang="zh-CN" hreflang="it">以前的版本（意大利语）</a></p>
 </main>
 <script>

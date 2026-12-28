@@ -1,9 +1,9 @@
 <!DOCTYPE html>
 <html lang="it" data-tema="scuro"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>CAD Drop Converter: da DWG a STEP e 3DS</title>
-<meta name="description" content="App gratuita per Windows che converte i DWG in STEP e 3DS: solidi, superfici, regioni e mesh. Versione beta.">
+<title>CAD Drop Converter: converte DWG, STEP e mesh</title>
+<meta name="description" content="App gratuita per Windows che apre DWG, STEP, STL, OBJ, 3DS e 3MF e li converte in STEP, IGES, STL, 3MF, 3DS, OBJ e glTF. Versione beta.">
 <meta property="og:title" content="CAD Drop Converter">
-<meta property="og:description" content="Converte i DWG in STEP e 3DS. Versione beta per Windows.">
+<meta property="og:description" content="Converte DWG, STEP e mesh in sette formati. Versione beta per Windows.">
 <meta property="og:image" content="https://stalioot.github.io/cad-drop-converter-releases/finestra.png">
 <link rel="alternate" hreflang="it" href="https://stalioot.github.io/cad-drop-converter-releases/">
 <link rel="alternate" hreflang="en" href="https://stalioot.github.io/cad-drop-converter-releases/en/">
@@ -71,27 +71,34 @@ details.lingua{position:relative;border:0;font-size:15px;width:max-content}detai
 </style></head><body><div class="alto"><details class="lingua"><summary aria-label="Language: Italiano"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-5 5-5 13 0 18M12 3c5 5 5 13 0 18"/></svg>Italiano<svg class="giu" aria-hidden="true" width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m2 4 4 4 4-4"/></svg></summary><nav aria-label="Language"><b lang="it" aria-current="page">Italiano</b><a href="en/" lang="en" hreflang="en">English</a><a href="de/" lang="de" hreflang="de">Deutsch</a><a href="es/" lang="es" hreflang="es">Español</a><a href="fr/" lang="fr" hreflang="fr">Français</a><a href="pt/" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a><a href="zh_CN/" lang="zh-CN" hreflang="zh-CN">简体中文</a><a href="ja/" lang="ja" hreflang="ja">日本語</a><a href="ar/" lang="ar" hreflang="ar">العربية</a></nav></details><button type="button" class="tema" hidden>Tema chiaro</button></div><main>
 <header class="testa"><img src="icona.svg" alt="" width="88" height="88">
 <h1>CAD Drop Converter</h1>
-<p>Apri un DWG, scegli i pezzi e salvali in STEP o 3DS. Non servono altri programmi.</p>
-<a class="scarica" href="https://github.com/Stalioot/cad-drop-converter-releases/releases/download/v0.4.1-beta/CAD-Drop-Converter-0.4.1-beta-installer.exe"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11m-5-5 5 5 5-5M5 20h14"/></svg>Scarica la beta</a>
-<p class="sotto">Versione 0.4.1 beta · 79 MB · Windows 10 o 11 a 64 bit · Gratuita</p>
+<p>Apri un DWG, uno STEP o una mesh, scegli i pezzi e salvali in uno di sette formati. Non servono altri programmi.</p>
+<a class="scarica" href="https://github.com/Stalioot/cad-drop-converter-releases/releases/download/v0.5.1-beta/CAD-Drop-Converter-0.5.1-beta-installer.exe"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11m-5-5 5 5 5-5M5 20h14"/></svg>Scarica la beta</a>
+<p class="sotto">Versione 0.5.1 beta · 80 MB · Windows 10 o 11 a 64 bit · Gratuita</p>
 <nav class="sotto" aria-label="Guide"><a href="#esempi">Esempi</a><a href="#installazione">Come si installa</a><a href="#aggiornare">Come si aggiorna</a><a href="novita.html">Novità</a><a href="guida.html">Guida per i tester</a><a href="#disinstallare">Come si disinstalla</a></nav></header>
 
 <div class="grande"><div class="clip" data-clip="uso"><div class="schermo" style="aspect-ratio:1560/1020"><img class="s" src="immagini/uso-scuro.webp" width="1560" height="1020" alt="La finestra dell'app con una staffa: a sinistra l'elenco dei pezzi, al centro il modello 3D, in basso formato ed esportazione"><img class="c" src="immagini/uso-chiaro.webp" width="1560" height="1020" alt="La finestra dell'app con una staffa: a sinistra l'elenco dei pezzi, al centro il modello 3D, in basso formato ed esportazione" loading=lazy></div><div class="comandi" hidden><button type="button" class="pieno">Schermo intero</button></div></div>
-<p class="didascalia">Trascini il DWG nella finestra, giri il modello e lo esporti in STEP. La ripresa è dell'app 0.4.1 a velocità normale; il puntatore è aggiunto e manca il passaggio in cui scegli dove salvare. I disegni più complessi richiedono più tempo.</p></div>
+<p class="didascalia">Trascini il file nella finestra, giri il modello, scegli STEP dal menu dei formati ed esporti. La ripresa è dell'app 0.5.1 a velocità normale; il puntatore è aggiunto e manca il passaggio in cui scegli dove salvare. I disegni più complessi richiedono più tempo.</p></div>
 
 <div class="fianco volta"><div class="testo"><h2 class="capo">Tieni aperti più disegni</h2>
-<p>Ogni DWG si apre in una scheda, con i suoi pezzi e le sue scelte. Se ne chiudi una per sbaglio, <b>Annulla</b> la riapre.</p>
-<p>La pagina iniziale mostra gli ultimi file aperti: clicchi la miniatura e il disegno torna. <b>Svuota</b> cancella l'elenco.</p></div>
+<p>Ogni file si apre in una scheda, con i suoi pezzi e le sue scelte. Se ne chiudi una per sbaglio, <b>Annulla</b> la riapre.</p>
+<p>La pagina iniziale mostra gli ultimi file aperti: clicchi la miniatura e il disegno torna. <b>Svuota</b> cancella l'elenco.</p>
+<p>Con almeno due disegni aperti, premi la freccia accanto a <b>Esporta</b> e scegli <b>Esporta tutte le schede</b>. Alla fine un riepilogo dice cosa è stato salvato.</p>
+<p>In Esplora file clicca un file con il tasto destro e scegli <b>Apri con</b>, <b>CAD Drop Converter</b>: diventa una scheda. Il tuo programma predefinito non cambia.</p></div>
 <div class="clip" data-clip="schede"><div class="schermo" style="aspect-ratio:1350/930"><img class="s" src="immagini/schede-scuro.webp" width="1350" height="930" alt="Due disegni aperti in due schede: in alto le linguette con i nomi dei file" loading=lazy><img class="c" src="immagini/schede-chiaro.webp" width="1350" height="930" alt="Due disegni aperti in due schede: in alto le linguette con i nomi dei file" loading=lazy></div><div class="comandi" hidden><button type="button" class="pieno">Schermo intero</button></div></div></div>
 
 <div class="fianco"><div class="testo"><h2 class="capo">Esporti solo i pezzi che ti servono</h2>
-<p>Clicca un pezzo e premi <b>Elimina</b>: esce dalla vista e dal file. Hai qualche secondo per premere <b>Annulla</b>. Il DWG non cambia.</p>
+<p>Clicca un pezzo e premi <b>Elimina</b>: esce dalla vista e dal file. Hai qualche secondo per premere <b>Annulla</b>. Il file originale non cambia.</p>
 <p><b>Isola</b> nasconde gli altri, così lo guardi da vicino. Nel file restano tutti. Con <b>Mostra tutto</b> tornano.</p></div>
 <div class="clip" data-clip="pezzi"><div class="schermo" style="aspect-ratio:1350/930"><img class="s" src="immagini/pezzi-scuro.webp" width="1350" height="930" alt="Un disegno con molti pezzi: quello scelto è evidenziato e sotto compaiono i comandi Elimina e Isola" loading=lazy><img class="c" src="immagini/pezzi-chiaro.webp" width="1350" height="930" alt="Un disegno con molti pezzi: quello scelto è evidenziato e sotto compaiono i comandi Elimina e Isola" loading=lazy></div><div class="comandi" hidden><button type="button" class="pieno">Schermo intero</button></div></div></div>
 
+<div class="fianco volta"><div class="testo"><h2 class="capo">Scegli tra sette formati</h2>
+<p>STEP e IGES hanno superfici esatte, per CAD e lavorazioni. Gli altri sono mesh a triangoli: STL e 3MF per la stampa 3D, 3DS e OBJ per il rendering, glTF per il web.</p>
+<p>I colori di pezzi e facce si vedono nella vista 3D e restano nei file esportati. L'STL non li prevede. Quelli dell'OBJ stanno in un file .mtl, da tenere accanto.</p></div>
+<div class="foto"><img class="s" src="immagini/formati-it-scuro.webp" width="1350" height="1020" alt="Il menu dei formati aperto: STEP e IGES tra le superfici esatte, STL, 3MF, 3DS, OBJ e glTF tra le mesh. Nella vista ci sono pezzi di molti colori" loading=lazy><img class="c" src="immagini/formati-it-chiaro.webp" width="1350" height="1020" alt="Il menu dei formati aperto: STEP e IGES tra le superfici esatte, STL, 3MF, 3DS, OBJ e glTF tra le mesh. Nella vista ci sono pezzi di molti colori" loading=lazy></div></div>
+
 <div class="griglia">
-<section><h2>STEP</h2><p>Superfici esatte, per CAD e lavorazioni. Se nel DWG raccordi, sweep o loft sono approssimati, l'app indica lo scarto.</p></section>
-<section><h2>3DS</h2><p>Triangoli, per il rendering. Scegli tu lo scarto massimo dalla superficie reale: si parte da 0,1 mm.</p></section>
+<section><h2>STEP e IGES</h2><p>Usa IGES se il tuo programma non apre lo STEP. Se nel DWG raccordi, sweep o loft sono approssimati, l'app indica lo scarto.</p></section>
+<section><h2>Formati mesh</h2><p>Scegli tu lo scarto massimo dei triangoli dalla superficie reale: si parte da 0,1 mm.</p></section>
 <section><h2>File controllati</h2><p>L'app rilegge ogni file prima di salvarlo. Se un pezzo non si può convertire, dice quale e perché.</p></section>
 </div>
 
@@ -102,21 +109,21 @@ details.lingua{position:relative;border:0;font-size:15px;width:max-content}detai
 <p>Nel DWG c'è un solido di 120 × 46,5 × 60 mm.</p>
 <div class="confronto">
 <figure><img src="immagini/staffa-step.webp" width="960" height="720" loading="lazy" alt="La staffa nel file STEP: facce intere, fori rotondi"><figcaption><b>STEP</b> · 137 kB<br>34 facce. Fori e angoli tondi restano cilindri, che un CAD può misurare.</figcaption></figure>
-<figure><img src="immagini/staffa-3ds.webp" width="960" height="720" loading="lazy" alt="La stessa staffa nel file 3DS, divisa in triangoli"><figcaption><b>3DS</b> · 13 kB<br>952 triangoli. I fori diventano poligoni con molti lati.</figcaption></figure>
+<figure><img src="immagini/staffa-3ds.webp" width="960" height="720" loading="lazy" alt="La stessa staffa nel file 3DS, divisa in triangoli"><figcaption><b>3DS</b> · 15 kB<br>952 triangoli. I fori diventano poligoni con molti lati.</figcaption></figure>
 </div></section>
 
 <section><h3>Un anello di tubo</h3>
 <p>Nel DWG ci sono cinque pezzi e ne è stato esportato uno, di 22 × 14 × 2 mm. Qui la differenza si vede di più, perché è tutto curvo.</p>
 <div class="confronto">
 <figure><img src="immagini/anello-step.webp" width="960" height="720" loading="lazy" alt="L'anello nel file STEP: otto facce lisce"><figcaption><b>STEP</b> · 22 kB<br>8 facce curve. Volume 184,88 mm³.</figcaption></figure>
-<figure><img src="immagini/anello-3ds.webp" width="960" height="720" loading="lazy" alt="Lo stesso anello nel file 3DS, coperto da una rete fitta di triangoli"><figcaption><b>3DS</b> · 40 kB<br>2.880 triangoli con scarto massimo di 0,1 mm. Volume 183,65 mm³.</figcaption></figure>
+<figure><img src="immagini/anello-3ds.webp" width="960" height="720" loading="lazy" alt="Lo stesso anello nel file 3DS, coperto da una rete fitta di triangoli"><figcaption><b>3DS</b> · 46 kB<br>2.880 triangoli con scarto massimo di 0,1 mm. Volume 183,65 mm³.</figcaption></figure>
 </div>
 <p style="margin-top:16px">Con uno scarto di 0,01 mm i triangoli diventano 6.120: la forma è più vicina all'originale e il file più pesante.</p></section>
 
 <section><h3>Solidi e mesh nello stesso disegno</h3>
-<p>Nel DWG ci sono 41 pezzi, di cui 16 sono mesh e facce 3D. Lo STEP non può contenerle: l'app te lo dice e con <b>Usa 3DS</b> compaiono in azzurro.</p>
+<p>Nel DWG ci sono 41 pezzi, di cui 16 sono mesh e facce 3D. STEP e IGES non possono contenerle: l'app te lo dice e con <b>Usa 3DS</b> compaiono nella vista e nell'elenco.</p>
 <p>All'apertura quattro pezzi approssimati restano esclusi finché non metti tu la spunta. Degli altri, 21 vanno nello STEP e 37 nel 3DS.</p>
-<div class="clip" data-clip="mesh"><div class="schermo" style="aspect-ratio:1350/930"><img class="s" src="immagini/mesh-scuro.webp" width="1350" height="930" alt="Lo stesso disegno con il formato 3DS: le mesh sono azzurre, solidi e superfici grigi" loading=lazy><img class="c" src="immagini/mesh-chiaro.webp" width="1350" height="930" alt="Lo stesso disegno con il formato 3DS: le mesh sono azzurre, solidi e superfici grigi" loading=lazy></div><div class="comandi" hidden><button type="button" class="pieno">Schermo intero</button></div></div></section></div>
+<div class="clip" data-clip="mesh"><div class="schermo" style="aspect-ratio:1350/930"><img class="s" src="immagini/mesh-scuro.webp" width="1350" height="930" alt="Lo stesso disegno con il formato 3DS: nella vista e nell'elenco ci sono anche le mesh" loading=lazy><img class="c" src="immagini/mesh-chiaro.webp" width="1350" height="930" alt="Lo stesso disegno con il formato 3DS: nella vista e nell'elenco ci sono anche le mesh" loading=lazy></div><div class="comandi" hidden><button type="button" class="pieno">Schermo intero</button></div></div></section></div>
 
 <div class="fianco volta" style="margin-top:56px"><div class="testo"><h2 class="capo">Se un pezzo non si converte, lo sai prima</h2>
 <p>In questo disegno una superficie contiene un'elica, che l'app non supporta ancora. L'elenco la segna <b>Non convertibile</b> e indica il motivo. Gli altri dieci pezzi si esportano.</p></div>
@@ -128,8 +135,9 @@ details.lingua{position:relative;border:0;font-size:15px;width:max-content}detai
 <div class="stretto">
 <section><h2>Prima di provarla</h2>
 <ul>
-<li>Apre i <b>DWG nei formati 2004, 2007, 2010, 2013 e 2018</b>, usati da AutoCAD 2004 in poi.</li>
-<li>Esporta <b>solidi 3D, superfici e regioni</b> in STEP e 3DS, <b>mesh e facce 3D</b> solo in 3DS. Linee, testi e oggetti con spessore restano fuori.</li>
+<li>Apre i <b>DWG nei formati 2004, 2007, 2010, 2013 e 2018</b>, usati da AutoCAD 2004 in poi, e i file <b>STEP (.step e .stp), STL, OBJ, 3DS e 3MF</b>.</li>
+<li>I file STEP, STL, OBJ, 3DS e 3MF possono arrivare a 500 MB, le mesh a 2 milioni di triangoli.</li>
+<li>Esporta <b>solidi 3D, superfici e regioni</b> in tutti e sette i formati, <b>mesh e facce 3D</b> solo in STL, 3MF, 3DS, OBJ e glTF. Linee, testi e oggetti con spessore restano fuori.</li>
 <li>I disegni restano sul tuo PC. L'app si collega a internet solo per cercare una versione nuova e scaricarla quando premi <b>Aggiorna</b>.</li>
 </ul>
 <p class="nota">È una versione di prova. Per ora non usare i file creati per produrre pezzi veri.</p></section>
@@ -141,7 +149,7 @@ details.lingua{position:relative;border:0;font-size:15px;width:max-content}detai
 <li>Segui i passaggi. Non serve la password di amministratore.</li>
 </ol>
 <p>Non disattivare l'antivirus o le protezioni di Windows. Se il file viene bloccato, fermati e segnalacelo.</p>
-<details><summary>Controlla che il file sia quello originale</summary><p>In PowerShell, <code>Get-FileHash</code> sul file scaricato deve dare questo codice SHA-256:<br><code>45c8a571c0f28469ba949d2c2b36fd5c5f14f6137153679da6292ae70700c00c</code></p></details></section>
+<details><summary>Controlla che il file sia quello originale</summary><p>In PowerShell, <code>Get-FileHash</code> sul file scaricato deve dare questo codice SHA-256:<br><code>9aeb6dc8baa670991e2fd9ae2b156e24ff62a26edd6868ee6aa5933007c852ce</code></p></details></section>
 
 <section id="aggiornare"><h2>Aggiornamenti</h2>
 <p>Quando esce una versione nuova, l'app te lo dice in alto. Premi <b>Aggiorna</b>: l'app la scarica, la installa e si riapre. Log e impostazioni restano. Per controllare subito scegli <b>Informazioni su CAD Drop Converter</b> dal menu dell'<b>ingranaggio</b> e premi <b>Cerca aggiornamenti</b>.</p>
@@ -165,7 +173,7 @@ details.lingua{position:relative;border:0;font-size:15px;width:max-content}detai
 <li>i log che hai salvato tu: il nome inizia con <b>cad-drop-converter-log</b>;</li>
 <li>la cartella estratta dallo zip, se avevi provato una versione precedente.</li>
 </ul>
-<p class="nota">I file STEP e 3DS che hai esportato e i tuoi DWG restano dove sono. Cancellali solo se non ti servono più.</p></section>
+<p class="nota">I file che hai esportato e i tuoi disegni restano dove sono. Cancellali solo se non ti servono più.</p></section>
 
 </div>
 <footer><p>La versione definitiva avrà licenza AGPL-3.0. Le licenze delle librerie usate sono nella cartella <b>Licenze</b> dell'app installata.<br>AutoCAD e DWG sono marchi di Autodesk, che non ha legami con questa app.</p></footer>
