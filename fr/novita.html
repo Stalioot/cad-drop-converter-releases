@@ -33,8 +33,19 @@ details.lingua{position:relative;border:0;font-size:15px;width:max-content}detai
 <a href="./">CAD Drop Converter</a>
 <h1>Nouveautés</h1>
 
-<section id="0.6.1"><h2>0.6.1 bêta</h2>
-<p class="data">28 décembre 2026</p>
+<section id="0.7.1"><h2>0.7.1 bêta</h2>
+<p class="data">1 janvier 2027</p>
+<ul>
+<li><b>Conversion isolée.</b> L'application lit et convertit les fichiers dans un espace séparé de Windows, sans réseau, sans accès à vos autres fichiers et sans pouvoir lancer de programmes. Cela limite les dégâts d'un fichier conçu pour nuire.</li>
+<li><b>STEP qui renvoient à d'autres fichiers.</b> L'application n'ouvre que ceux du même dossier ou d'un sous-dossier, et un avis indique les autres. Avant, elle suivait n'importe quel chemin, même vers un autre ordinateur.</li>
+<li><b>STEP et IGES endommagés.</b> Beaucoup interrompaient la conversion. Maintenant l'application les reconnaît avant et indique que le fichier est endommagé.</li>
+<li><b>Dessins avec des milliers de pièces.</b> La fenêtre répond pendant leur chargement. Avec 9 000 objets, elle restait figée 25 secondes.</li>
+<li><b>Mises à jour.</b> L'application refuse une annonce plus ancienne qu'une annonce déjà vue. Aucun programme ne peut modifier l'installateur entre la vérification et le lancement.</li>
+<li><b>« Ouvrir le dossier ».</b> Si un programme du même nom se trouvait à côté du dossier, le bouton pouvait le lancer. Corrigé.</li>
+<li><b>PC sans OpenGL.</b> L'application se fermait à l'ouverture d'un dessin. Maintenant elle l'ouvre sans l'aperçu 3D : vous choisissez les pièces dans la liste et vous les exportez.</li>
+</ul></section>
+
+<section id="0.6.1"><details><summary><h2>0.6.1 bêta</h2><span>28 décembre 2026</span></summary>
 <ul>
 <li><b>DXF en entrée.</b> À partir du format 2004, le résultat est le même qu'avec le DWG : solides, surfaces, maillages, couleurs et unités. Les DXF 2000 perdent certaines couleurs, certains balayages et lissages. Les R12 ne contiennent que des maillages et des faces 3D.</li>
 <li><b>IGES en entrée.</b> L'application ouvre les fichiers .iges et .igs. Les faces séparées restent des surfaces : l'application ne les coud pas en un solide.</li>
@@ -42,7 +53,7 @@ details.lingua{position:relative;border:0;font-size:15px;width:max-content}detai
 <li><b>STEP en pouces.</b> Certaines pièces valides étaient signalées comme non convertibles. Corrigé.</li>
 <li><b>3MF de PrusaSlicer.</b> Un avis indique s'il y a des volumes négatifs, des modificateurs ou des supports : dans l'application, ils sont pleins.</li>
 <li><b>Limite de mémoire.</b> La conversion utilise au plus la moitié de la mémoire du PC, ou 2 Go si la moitié est inférieure. Un fichier endommagé ne peut plus la remplir entièrement.</li>
-</ul></section>
+</ul></details></section>
 
 <section id="0.5.1"><details><summary><h2>0.5.1 bêta</h2><span>28 décembre 2026</span></summary>
 <ul>

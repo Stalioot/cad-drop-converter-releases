@@ -33,8 +33,19 @@ details.lingua{position:relative;border:0;font-size:15px;width:max-content}detai
 <a href="./">CAD Drop Converter</a>
 <h1>Novidades</h1>
 
-<section id="0.6.1"><h2>0.6.1 beta</h2>
-<p class="data">28 de dezembro de 2026</p>
+<section id="0.7.1"><h2>0.7.1 beta</h2>
+<p class="data">1 de janeiro de 2027</p>
+<ul>
+<li><b>Conversão isolada.</b> O app lê e converte os arquivos em um espaço separado do Windows, sem rede, sem acesso aos seus outros arquivos e sem poder iniciar programas. Isso limita os danos de um arquivo feito para causar problemas.</li>
+<li><b>STEP que citam outros arquivos.</b> O app abre somente os que estão na mesma pasta ou em uma subpasta, e um aviso indica os outros. Antes ele seguia qualquer caminho, até para outro computador.</li>
+<li><b>STEP e IGES danificados.</b> Muitos interrompiam a conversão. Agora o app os reconhece antes e diz que o arquivo está danificado.</li>
+<li><b>Desenhos com milhares de peças.</b> A janela responde enquanto eles carregam. Com 9.000 objetos, antes ela ficava parada por 25 segundos.</li>
+<li><b>Atualizações.</b> O app recusa um anúncio mais antigo do que um já visto. Nenhum programa pode alterar o instalador entre a verificação e o início.</li>
+<li><b>"Abrir pasta".</b> Se havia um programa com o mesmo nome ao lado da pasta, o botão podia iniciá-lo. Corrigido.</li>
+<li><b>PC sem OpenGL.</b> O app fechava ao abrir um desenho. Agora ele abre o desenho sem a prévia 3D: você escolhe as peças na lista e as exporta.</li>
+</ul></section>
+
+<section id="0.6.1"><details><summary><h2>0.6.1 beta</h2><span>28 de dezembro de 2026</span></summary>
 <ul>
 <li><b>DXF na entrada.</b> A partir do formato 2004 o resultado é o mesmo do DWG: sólidos, superfícies, malhas, cores e unidades. Os DXF 2000 perdem algumas cores, varreduras e lofts. Os R12 contêm somente malhas e faces 3D.</li>
 <li><b>IGES na entrada.</b> O app abre arquivos .iges e .igs. As faces soltas continuam sendo superfícies: o app não as costura em um sólido.</li>
@@ -42,7 +53,7 @@ details.lingua{position:relative;border:0;font-size:15px;width:max-content}detai
 <li><b>STEP em polegadas.</b> Algumas peças válidas apareciam como não conversíveis. Corrigido.</li>
 <li><b>3MF do PrusaSlicer.</b> Um aviso diz se há volumes negativos, modificadores ou suportes: no app eles são maciços.</li>
 <li><b>Limite de memória.</b> A conversão usa no máximo metade da memória do PC, ou 2 GB se a metade for menor. Um arquivo danificado não pode mais ocupá-la toda.</li>
-</ul></section>
+</ul></details></section>
 
 <section id="0.5.1"><details><summary><h2>0.5.1 beta</h2><span>28 de dezembro de 2026</span></summary>
 <ul>

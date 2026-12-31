@@ -33,8 +33,19 @@ details.lingua{position:relative;border:0;font-size:15px;width:max-content}detai
 <a href="./">CAD Drop Converter</a>
 <h1>Neuerungen</h1>
 
-<section id="0.6.1"><h2>0.6.1 Beta</h2>
-<p class="data">28. Dezember 2026</p>
+<section id="0.7.1"><h2>0.7.1 Beta</h2>
+<p class="data">1. Januar 2027</p>
+<ul>
+<li><b>Isolierte Konvertierung.</b> Die App liest und konvertiert Dateien in einem getrennten Bereich von Windows, ohne Netzwerk, ohne Zugriff auf Ihre anderen Dateien und ohne Programme starten zu können. Das begrenzt den Schaden durch eine absichtlich manipulierte Datei.</li>
+<li><b>STEP-Dateien, die auf andere Dateien verweisen.</b> Die App öffnet nur Dateien im selben Ordner oder in einem Unterordner, ein Hinweis nennt die übrigen. Bisher folgte sie jedem Pfad, auch zu einem anderen Computer.</li>
+<li><b>Beschädigte STEP- und IGES-Dateien.</b> Viele davon haben die Konvertierung abgebrochen. Jetzt erkennt die App sie vorher und meldet, dass die Datei beschädigt ist.</li>
+<li><b>Zeichnungen mit Tausenden von Teilen.</b> Das Fenster reagiert, während sie geladen werden. Bei 9.000 Objekten blieb es bisher 25 Sekunden stehen.</li>
+<li><b>Aktualisierungen.</b> Die App lehnt eine Ankündigung ab, die älter ist als eine bereits gesehene. Zwischen Prüfung und Start kann kein Programm das Installationsprogramm verändern.</li>
+<li><b>„Ordner öffnen“.</b> Lag neben dem Ordner ein Programm mit demselben Namen, konnte die Schaltfläche es starten. Behoben.</li>
+<li><b>PCs ohne OpenGL.</b> Die App wurde beim Öffnen einer Zeichnung beendet. Jetzt öffnet sie die Zeichnung ohne 3D-Vorschau: Sie wählen die Teile in der Liste aus und exportieren sie.</li>
+</ul></section>
+
+<section id="0.6.1"><details><summary><h2>0.6.1 Beta</h2><span>28. Dezember 2026</span></summary>
 <ul>
 <li><b>DXF öffnen.</b> Ab dem Format 2004 ist das Ergebnis dasselbe wie bei der DWG: Volumenkörper, Flächen, Netze, Farben und Einheiten. DXF-Dateien im Format 2000 verlieren einige Farben, Sweeps und Anhebungen. Im Format R12 enthalten sie nur Netze und 3D-Flächen.</li>
 <li><b>IGES öffnen.</b> Die App öffnet .iges- und .igs-Dateien. Einzelne Flächen bleiben Flächen: Die App fügt sie nicht zu einem Volumenkörper zusammen.</li>
@@ -42,7 +53,7 @@ details.lingua{position:relative;border:0;font-size:15px;width:max-content}detai
 <li><b>STEP in Zoll.</b> Einige gültige Teile galten als nicht konvertierbar. Behoben.</li>
 <li><b>3MF aus PrusaSlicer.</b> Ein Hinweis zeigt, ob negative Volumen, Modifikatoren oder Stützen enthalten sind: In der App sind sie massiv.</li>
 <li><b>Speichergrenze.</b> Die Konvertierung nutzt höchstens die Hälfte des Arbeitsspeichers, oder 2 GB, wenn die Hälfte weniger ist. Eine beschädigte Datei kann ihn nicht mehr ganz füllen.</li>
-</ul></section>
+</ul></details></section>
 
 <section id="0.5.1"><details><summary><h2>0.5.1 Beta</h2><span>28. Dezember 2026</span></summary>
 <ul>

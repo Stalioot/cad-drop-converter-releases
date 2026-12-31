@@ -33,8 +33,19 @@ details.lingua{position:relative;border:0;font-size:15px;width:max-content}detai
 <a href="./">CAD Drop Converter</a>
 <h1>新增功能</h1>
 
-<section id="0.6.1"><h2>0.6.1 测试版</h2>
-<p class="data">2026年12月28日</p>
+<section id="0.7.1"><h2>0.7.1 测试版</h2>
+<p class="data">2027年1月1日</p>
+<ul>
+<li><b>隔离转换。</b>应用在 Windows 的独立空间中读取和转换文件：不能联网，不能访问您的其他文件，也不能启动程序。这样可以限制恶意文件造成的损害。</li>
+<li><b>引用其他文件的 STEP。</b>应用只打开同一文件夹或子文件夹中的文件，并在提示中列出其余文件。以前它会访问任何路径，甚至是另一台电脑上的路径。</li>
+<li><b>损坏的 STEP 和 IGES。</b>以前许多此类文件会使转换中断。现在应用会提前识别，并说明文件已损坏。</li>
+<li><b>包含数千个零件的图形。</b>加载时窗口仍可响应。以前打开 9,000 个对象时，窗口会停止响应 25 秒。</li>
+<li><b>更新。</b>应用会拒绝比已收到的更旧的更新通知。从检查到启动，任何程序都无法更改安装程序。</li>
+<li><b>“打开文件夹”。</b>如果文件夹旁边有同名程序，该按钮可能会启动它。此问题已修复。</li>
+<li><b>没有 OpenGL 的电脑。</b>以前打开图形时应用会关闭。现在可以打开图形，但不显示三维预览：您可以从列表中选择零件并导出。</li>
+</ul></section>
+
+<section id="0.6.1"><details><summary><h2>0.6.1 测试版</h2><span>2026年12月28日</span></summary>
 <ul>
 <li><b>可打开 DXF。</b>2004 及更高格式的结果与 DWG 相同：实体、曲面、网格、颜色和单位。DXF 2000 文件会丢失部分颜色、扫掠和放样。R12 文件只包含网格和三维面。</li>
 <li><b>可打开 IGES。</b>应用可打开 .iges 和 .igs 文件。分离的面仍为曲面：应用不会将它们缝合为实体。</li>
@@ -42,7 +53,7 @@ details.lingua{position:relative;border:0;font-size:15px;width:max-content}detai
 <li><b>以英寸为单位的 STEP。</b>部分有效零件曾被标记为无法转换。此问题已修复。</li>
 <li><b>PrusaSlicer 的 3MF。</b>如果文件包含负体积、修改器或支撑，应用会给出提示：它们在应用中显示为实心。</li>
 <li><b>内存限制。</b>转换最多使用电脑内存的一半；如果一半不足 2 GB，则最多使用 2 GB。损坏的文件不会再占满全部内存。</li>
-</ul></section>
+</ul></details></section>
 
 <section id="0.5.1"><details><summary><h2>0.5.1 测试版</h2><span>2026年12月28日</span></summary>
 <ul>
