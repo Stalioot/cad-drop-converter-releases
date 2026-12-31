@@ -1,0 +1,4 @@
+Contact: https://github.com/Stalioot/cad-drop-converter-releases/security/advisories/new
+Expires: 2027-12-15T00:00:00Z
+Preferred-Languages: it, en
+Canonical: https://stalioot.github.io/cad-drop-converter-releases/.well-known/security.txt
